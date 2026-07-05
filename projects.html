@@ -4,20 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Farshad Nozad Heravi</title>
+    <meta name="description" content="Robotics engineering projects by Farshad Nozad Heravi — real-hardware manipulation systems, ROS 2 drivers, motion planning libraries, autonomous navigation, and applied AI.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://farshad-heravi.github.io/projects.html">
+    <meta property="og:title" content="Projects | Farshad Nozad Heravi">
+    <meta property="og:description" content="Real-hardware manipulation systems, ROS 2 drivers, motion planning libraries, autonomous navigation, and applied AI.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/wrs25_single_arm_thumbnail.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -25,201 +38,213 @@
 
     <main class="main-content">
         <div class="container">
-            <h2>My Projects</h2>
-            <p>Here is a selection of my work. Each project includes a description of the challenge, my technical approach, and the outcome.</p>
+            <h2>Projects</h2>
+            <p class="page-intro">A selection of my work, from robotic cells validated in live competition to open-source drivers and libraries. Real-hardware systems first, then simulation and applied-AI projects. Each page covers the challenge, the technical approach, and the measured outcome.</p>
 
             <div class="projects-grid">
-                <!-- Project 1 - wrs25 -->
-                 <!-- TODO: add thumbnail image for this + add more images to the gallery of this project -->
-                <a href="project-packaging-cell.html" class="project-card-link">
-                    <div class="project-card">
-                        <img src="media/images/wrs25_thumbnail.png" alt="Autonomous Dual-Arm Packaging Cell" class="project-image">
-                        <div class="project-content">
-                            <h3 style="text-align: center;">Autonomous Dual-Arm Packaging Cell</h3>
-                            <p>Developed a complete robotic packaging workflow in simulation, including box assembly, packing, and sealing. Implemented motion planning for a dual-arm cell to optimize for efficiency and collision-free operations.</p>
-                            <div class="project-tags">
-                                <span class="tag">ROS2</span>
-                                <span class="tag">Isaac Sim</span>
-                                <span class="tag">C++</span>
-                                <span class="tag">Motion Planning</span>
-                                <span class="tag">Behaviour Tree</span>
-                            </div>
-                        </div>
-                    </div>
-                </a>
 
-                <!-- Project 1.5 - Vogui Mobile Manipulator -->
-                <a href="project-vogui.html" class="project-card-link">
-                    <div class="project-card">
-                        <img src="media/images/navigation_thumbnail.jpeg" alt="Autonomous Exploration and Mapping with a Mobile Manipulator" class="project-image">
-                        <div class="project-content">
-                            <h3 style="text-align: center;">Autonomous Exploration and Mapping with a Mobile Manipulator</h3>
-                            <p>Simulated a Robotnik Vogui+ rover with a UR5e arm in ROS 2 Jazzy and Gazebo Harmonic. Implemented autonomous exploration, 2D mapping (SLAM), and Nav2 in Ackermann mode.</p>
-                            <div class="project-tags">
-                                <span class="tag">ROS2</span>
-                                <span class="tag">Gazebo</span>
-                                <span class="tag">Nav2</span>
-                                <span class="tag">SLAM</span>
-                                <span class="tag">MoveIt2</span>
-                                <span class="tag">Simulation</span>
-                            </div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 2 - Single-Arm Robotic Cell for packing -->
+                <!-- 1. WRS 2025 — real hardware, competition -->
                 <a href="project-wrs25.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/wrs25_single_arm_thumbnail.png" alt="Autonomous Robotic Cell for Multi-Stage Logistics Assembly and Packaging" class="project-image"> <!-- TODO: replace the thumbnail image -->
+                        <div class="card-media">
+                            <img src="media/images/wrs25_single_arm_thumbnail.png" alt="Autonomous packaging robotic cell at the World Robot Summit 2025" class="project-image" loading="lazy">
+                            <span class="badge">REAL HARDWARE · COMPETITION</span>
+                        </div>
                         <div class="project-content">
-                            <h3 style="text-align: center;">Autonomous Robotic Cell for Multi-Stage Logistics Assembly and Packaging</h3>
-                            <p>Autonomous packaging cell implemented both in simulation and on a real robot.</p>
+                            <h3>Autonomous Packaging Cell — World Robot Summit 2025</h3>
+                            <p>Led a UR5e robotic cell that autonomously erects flat cartons, packs bottles, seals, and delivers — validated live at WRS 2025 (Aichi, Japan): 100% pick success, 20.7&nbsp;s/bottle cycle time, &lt;€500 hardware cost. Published at ICCAS 2026.</p>
                             <div class="project-tags">
                                 <span class="tag">ROS2</span>
-                                <span class="tag">Manipulation</span>
-                                <span class="tag">Motion Planning</span>
+                                <span class="tag">MoveIt2</span>
                                 <span class="tag">Behavior Trees</span>
-                                <span class="tag">Simulation</span>
+                                <span class="tag">YOLOv8</span>
+                                <span class="tag">Motion Planning</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <!-- Project 2.5 - Collision-Aware Pick-and-Place Manipulation Stack -->
+                <!-- 2. OnRobot RG6 driver — real hardware -->
+                <a href="project-onrobot-rg6.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="card-media">
+                            <img src="media/images/rg6_thumbnail.png" alt="OnRobot RG6 gripper driven by a ROS 2 hardware interface" class="project-image" loading="lazy">
+                            <span class="badge">REAL HARDWARE</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>OnRobot RG6 — ROS 2 Hardware Driver</h3>
+                            <p>Production-style <code>ros2_control</code> hardware interface driving a real OnRobot RG6 industrial gripper over Modbus/TCP — RAII libmodbus layer, full lifecycle management, and a MoveIt&nbsp;2-ready Xacro model with four-bar mimic joints.</p>
+                            <div class="project-tags">
+                                <span class="tag">C++17</span>
+                                <span class="tag">ros2_control</span>
+                                <span class="tag">Modbus/TCP</span>
+                                <span class="tag">MoveIt2</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 3. Rigid-flexible manipulator — real hardware, PhD -->
+                <a href="project-flexible-manipulator.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="card-media">
+                            <img src="media/images/real_rflm.jpg" alt="Rigid-flexible link manipulator experimental setup on a UR5e" class="project-image" loading="lazy">
+                            <span class="badge">REAL HARDWARE · PHD RESEARCH</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Rigid-Flexible Link Manipulator Control</h3>
+                            <p>Ph.D. research on dynamic modeling, state estimation, and vibration control of flexible-link manipulators. Designed an asynchronous Kalman filter fusing 30&nbsp;Hz vision with 100&nbsp;Hz IMU data at a 1000&nbsp;Hz estimation rate, validated with MPC on a physical UR5e. Published at ReMAR 2024.</p>
+                            <div class="project-tags">
+                                <span class="tag">Control Systems</span>
+                                <span class="tag">Kalman Filter</span>
+                                <span class="tag">MPC</span>
+                                <span class="tag">C++</span>
+                                <span class="tag">OpenCV</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 4. Camera balancer — real hardware -->
+                <a href="project-camera-balancer.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="card-media">
+                            <img src="media/images/project_camera_balancer_img1.jpg" alt="Two-DoF camera stabilization platform mounted on a rover" class="project-image" loading="lazy">
+                            <span class="badge">REAL HARDWARE</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Two-DoF Camera Balancer</h3>
+                            <p>Embedded real-time stabilization system for rovers on uneven terrain — Kalman-filter sensor fusion and PID control on Arduino, integrated with ROS&nbsp;2. Field-tested on Spot, Go2, and a Summit rover at the Pompeii archaeological site, cutting sensor noise and drift by 85%.</p>
+                            <div class="project-tags">
+                                <span class="tag">Embedded</span>
+                                <span class="tag">Sensor Fusion</span>
+                                <span class="tag">PID Control</span>
+                                <span class="tag">ROS2</span>
+                                <span class="tag">Arduino</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 5. Manipulation stack — simulation library -->
                 <a href="project-manipulation-stack.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/pnp_thumbnail.png" alt="Collision-Aware Pick-and-Place Manipulation Stack" class="project-image">
+                        <div class="card-media">
+                            <img src="media/images/pnp_thumbnail.png" alt="Collision-aware pick-and-place manipulation stack in MuJoCo" class="project-image" loading="lazy">
+                            <span class="badge badge-sim">SIMULATION · LIBRARY</span>
+                        </div>
                         <div class="project-content">
-                            <h3 style="text-align: center;">Collision-Aware Pick-and-Place Manipulation Stack</h3>
-                            <p>A modular manipulation library with a high-performance C++ engine exposed to Python via PyBind11. Implements DLS inverse kinematics, grasp-aware RRT planning on MuJoCo collision queries, quintic-polynomial trajectories, and PD torque control — robot- and gripper-agnostic across UR5e, Panda, and xArm7.</p>
+                            <h3>Collision-Aware Pick-and-Place Manipulation Stack</h3>
+                            <p>Modular manipulation library with a high-performance C++ engine exposed to Python via PyBind11 — DLS inverse kinematics, grasp-aware RRT planning on MuJoCo collision queries, quintic trajectories, and PD torque control. Robot- and gripper-agnostic across UR5e, Panda, and xArm7.</p>
                             <div class="project-tags">
-                                <span class="tag">C++</span>
-                                <span class="tag">Python</span>
+                                <span class="tag">C++17</span>
                                 <span class="tag">PyBind11</span>
                                 <span class="tag">MuJoCo</span>
                                 <span class="tag">Motion Planning</span>
                                 <span class="tag">Inverse Kinematics</span>
-                                <span class="tag">Simulation</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <!-- Project 2.6 - OnRobot RG6 ROS 2 Hardware Driver -->
-                <a href="project-onrobot-rg6.html" class="project-card-link">
+                <!-- 6. Dual-arm packaging — simulation -->
+                <a href="project-packaging-cell.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/rg6_thumbnail.png" alt="OnRobot RG6 ROS 2 ros2_control Hardware Driver" class="project-image">
+                        <div class="card-media">
+                            <img src="media/images/wrs25_thumbnail.png" alt="Dual-arm packaging cell simulated in Isaac Sim" class="project-image" loading="lazy">
+                            <span class="badge badge-sim">SIMULATION</span>
+                        </div>
                         <div class="project-content">
-                            <h3 style="text-align: center;">OnRobot RG6 — ROS 2 Hardware Driver</h3>
-                            <p>A production-style <code>ros2_control</code> hardware interface that drives a real OnRobot RG6 industrial gripper over Modbus/TCP. Exposes the device as a standard prismatic joint with a RAII libmodbus layer, full lifecycle management, and a MoveIt 2-ready Xacro model with four-bar mimic joints.</p>
+                            <h3>Dual-Arm Packaging Cell (Isaac Sim)</h3>
+                            <p>Full-stack simulation of a dual-arm cell packaging bottle sprayers at the end of a production line — collision-free coordinated motion planning with MoveIt&nbsp;2 (RRTConnect + Pilz) and behavior-tree task orchestration in Isaac Sim.</p>
                             <div class="project-tags">
                                 <span class="tag">ROS2</span>
-                                <span class="tag">ros2_control</span>
-                                <span class="tag">C++</span>
-                                <span class="tag">Modbus/TCP</span>
+                                <span class="tag">Isaac Sim</span>
                                 <span class="tag">MoveIt2</span>
-                                <span class="tag">Hardware</span>
+                                <span class="tag">Behavior Trees</span>
+                                <span class="tag">C++</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <!-- Project 3 -->
-                <a href="project-flexible-manipulator.html" class="project-card-link">
+                <!-- 7. Vogui exploration — simulation -->
+                <a href="project-vogui.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/real_rflm.jpg" alt="Spatial Rigid-Flexible Link Manipulator" class="project-image">
-                        <div class="project-content">
-                            <h3 style="text-align: center;">Rigid-Flexible Link Manipulator Control</h3>
-                            <p>Developed dynamic modeling, motion planning, and advanced control for rigid-flexible manipulators. Implemented marker-based tracking and an asynchronous Kalman filter for state estimation, achieving a 1000 Hz rate.</p>
-                            <div class="project-tags">
-                                <span class="tag">ROS</span>
-                                <span class="tag">C++</span>
-                                <span class="tag">Python</span>
-                                <span class="tag">OpenCV</span>
-                                <span class="tag">State Estimation</span>
-                                <span class="tag">Kalman Filter</span>
-                                <span class="tag">Dynamics</span>
-                                <span class="tag">Control Systems</span>
-                                <span class="tag">MPC</span>
-                            </div>
+                        <div class="card-media">
+                            <img src="media/images/navigation_thumbnail.jpeg" alt="Mobile manipulator exploring and mapping an unknown environment" class="project-image" loading="lazy">
+                            <span class="badge badge-sim">SIMULATION</span>
                         </div>
-                    </div>
-                </a>
-                
-                <!-- Project 3 -->
-                <a href="project-camera-balancer.html" class="project-card-link">
-                    <div class="project-card">
-                        <img src="media/images/project_camera_balancer_img1.jpg" alt="Two-DoF Camera Balancer" class="project-image">
                         <div class="project-content">
-                            <h3 style="text-align: center;">Two-DoF Camera Balancer</h3>
-                            <p>Designed and controlled a 2-DoF camera stabilization system for autonomous navigation on uneven terrain. Implemented a Kalman filter for sensor fusion, achieving an 85% reduction in sensor noise and drift.</p>
+                            <h3>Autonomous Exploration with a Mobile Manipulator</h3>
+                            <p>Robotnik Vogui+ rover with a UR5e arm in ROS&nbsp;2 Jazzy and Gazebo Harmonic — frontier-based autonomous exploration, 2D SLAM, and Nav2 in Ackermann mode, fully containerized with Docker Compose. Includes an analysis of LiDAR-only SLAM failure modes.</p>
                             <div class="project-tags">
-                                <span class="tag">ROS2</span>
-                                <span class="tag">C++</span>
-                                <span class="tag">Python</span>
-                                <span class="tag">Arduino</span>
-                                <span class="tag">Sensor Fusion</span>
-                                <span class="tag">Hardware</span>
+                                <span class="tag">ROS2 Jazzy</span>
+                                <span class="tag">Nav2</span>
+                                <span class="tag">SLAM</span>
+                                <span class="tag">MoveIt2</span>
+                                <span class="tag">Docker</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <!-- Project 4 - hand gesture -->
+                <!-- 8. Hand gesture — AI/ML -->
                 <a href="project-hand-gesture.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/project_hand_gesture_detection_thumbnail.png" alt="Hand Gesture Detection Module" class="project-image">
+                        <div class="card-media">
+                            <img src="media/images/project_hand_gesture_detection_thumbnail.png" alt="Real-time hand gesture recognition system" class="project-image" loading="lazy">
+                            <span class="badge badge-ai">AI / ML</span>
+                        </div>
                         <div class="project-content">
-                            <h3>Hand Gesture Detection Module</h3>
-                            <p>Fine-tuned a deep learning model for real-time hand gesture recognition with 97% accuracy, enabling intuitive human-robot interaction for industrial applications. Curated a custom small-sized dataset for hand gestures.</p>
+                            <h3>Real-Time Hand Gesture Recognition</h3>
+                            <p>End-to-end ML system recognizing 10 gestures for human-robot interaction — custom dataset, 39 engineered landmark features, a systematic 8-architecture study, and a full MLOps pipeline. 99.47% test accuracy at 0.48&nbsp;ms inference.</p>
                             <div class="project-tags">
                                 <span class="tag">PyTorch</span>
-                                <span class="tag">Mediapipe</span>
-                                <span class="tag">Deep Learning</span>
+                                <span class="tag">MediaPipe</span>
                                 <span class="tag">Computer Vision</span>
-                                <span class="tag">OpenCV</span>
                                 <span class="tag">MLOps</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <!-- Project 5 - Personal Multidoc Q&A LLM -->
+                <!-- 9. Multidoc QA LLM — AI/ML -->
                 <a href="project-multidoc-qa-llm.html" class="project-card-link">
                     <div class="project-card">
-                        <img src="media/images/projects_personal_llm_thumbnail.jpg" alt="Personal Multidoc Q&A LLM" class="project-image">
+                        <div class="card-media">
+                            <img src="media/images/projects_personal_llm_thumbnail.jpg" alt="Privacy-first multi-document question answering with local LLMs" class="project-image" loading="lazy">
+                            <span class="badge badge-ai">AI / ML</span>
+                        </div>
                         <div class="project-content">
-                            <h3>Personal Multidoc Q&A LLM</h3>
-                            <p>Developed a privacy-first multi-document question-answering system using local LLMs via Ollama. Supports multiple PDFs and web URLs with intelligent TF-IDF search, providing AI-generated answers with source citations while maintaining complete data privacy.</p>
+                            <h3>Personal Multi-Document Q&amp;A LLM</h3>
+                            <p>Privacy-first document question-answering running entirely on local hardware — RAG pipeline over multiple PDFs and URLs with TF-IDF retrieval, local LLMs via Ollama, and source-cited answers in a Streamlit interface.</p>
                             <div class="project-tags">
                                 <span class="tag">Python</span>
                                 <span class="tag">LLM</span>
                                 <span class="tag">RAG</span>
-                                <span class="tag">Streamlit</span>
                                 <span class="tag">Ollama</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                
             </div>
         </div>
     </main>
 
     <footer class="main-footer">
         <div class="container">
-            <p>Get in touch:</p>
             <div class="social-icons">
-                <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:f.n.heravi@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/fheravi" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/farshad-heravi" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
+    <script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
-

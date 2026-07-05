@@ -3,21 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume | Farshad Nozad Heravi</title>
+    <title>Experience | Farshad Nozad Heravi</title>
+    <meta name="description" content="Experience, education, publications, and certifications of Farshad Nozad Heravi — Senior Robotics Engineer at the Istituto Italiano di Tecnologia (IIT), Ph.D. in Robotics.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/resume.html">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://farshad-heravi.github.io/resume.html">
+    <meta property="og:title" content="Experience | Farshad Nozad Heravi">
+    <meta property="og:description" content="Senior Robotics Engineer — experience, education, publications, and certifications.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/profile-photo.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html" class="active">Resume</a></li>
+                    <li><a href="resume.html" class="active">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -25,44 +38,125 @@
 
     <main class="main-content">
         <div class="container">
-            <section class="resume-section">
-                <h2>Resume & Qualifications</h2>
-                <p>For a detailed overview of my experience, please download my full resume.</p>
-                <!-- TODO: Make sure your resume PDF is in your repository and the name matches -->
-                <a href="ATS_Friendly_Technical_Resume.pdf" class="btn" download>Download CV</a>
+            <h2>Experience</h2>
+            <p class="page-intro">Senior Robotics Engineer with 6+ years spanning academic research and industrial deployment — leading teams that ship full-stack ROS&nbsp;2 systems on real hardware.</p>
 
+            <!-- NOTE (not visible on site): dates/titles below were drafted from the
+                 project pages — please verify and correct role titles, start dates,
+                 and add any pre-PhD industry roles that belong here. -->
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Senior Robotics Engineer &amp; Team Lead</h3>
+                    <span class="org">Industrial Robotics Facility, Istituto Italiano di Tecnologia (IIT) — Genova, Italy</span>
+                    <span class="period">2024 — Present</span>
+                    <ul>
+                        <li>Lead engineer for robotic manipulation systems within the <strong>EU Horizon Europe projects RENÉE (GA 101138415) and MASTERLY (GA 101091800)</strong>, targeting modular and adaptable robotic systems for industry.</li>
+                        <li>Project lead of the team competing at the <strong>World Robot Summit 2025 Manufacturing Challenge</strong> (Aichi, Japan): architected and integrated an autonomous packaging cell achieving <strong>100% pick success</strong> and a 20.7&nbsp;s/bottle cycle time under live competition conditions.</li>
+                        <li>Ship full-stack ROS&nbsp;2 systems on real hardware — behavior-tree task orchestration, multi-planner motion planning (MoveIt&nbsp;2, Pilz, OMPL), vision pipelines (YOLOv8), and <code>ros2_control</code> hardware drivers.</li>
+                        <li>Bridge research-stage technology to production-ready deployment: system architecture, risk analysis, hand-eye calibration, and validation on industrial testbeds.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <h3>Ph.D. Researcher — Robotics and Bio-Engineering</h3>
+                    <span class="org">University of Genova &amp; Istituto Italiano di Tecnologia (IIT) — Genova, Italy</span>
+                    <span class="period">Nov 2020 — Mar 2024</span>
+                    <ul>
+                        <li>Researched dynamic modeling, state estimation, and vibration control of <strong>rigid-flexible link manipulators</strong> for high-speed, lightweight industrial robots.</li>
+                        <li>Designed a novel <strong>asynchronous Kalman filter</strong> fusing 30&nbsp;Hz camera and 100&nbsp;Hz IMU data into a real-time state estimate at up to <strong>1000&nbsp;Hz</strong>; validated MPC and force control on a physical UR5e testbed.</li>
+                        <li>Published at the 6th International Conference on Reconfigurable Mechanisms and Robots (<strong>ReMAR 2024</strong>).</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <h3>M.Sc. — Mechanical Engineering</h3>
+                    <span class="org">University of Tehran — Tehran, Iran</span>
+                    <span class="period">Sep 2016 — Jan 2019</span>
+                    <ul>
+                        <li>Graduate research in dynamics and control; foundation in modeling, simulation, and mechatronic system design.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <section class="resume-section">
                 <div class="resume-grid">
                     <div class="resume-column">
-                        <h3>Education</h3>
+                        <h3><i class="fas fa-graduation-cap"></i>Education</h3>
                         <div class="education-item">
                             <p class="institution">University of Genova / Istituto Italiano di Tecnologia (IIT)</p>
                             <p>Ph.D. in Robotics and Bio-Engineering</p>
-                            <p><small>Genova, Italy | Nov 2020 - March 2024</small></p>
+                            <p><small>Genova, Italy | Nov 2020 — Mar 2024</small></p>
                         </div>
                         <div class="education-item">
                             <p class="institution">University of Tehran</p>
                             <p>M.Sc. in Mechanical Engineering</p>
-                            <p><small>Tehran, Iran | Sept 2016 - Jan 2019</small></p>
+                            <p><small>Tehran, Iran | Sep 2016 — Jan 2019</small></p>
                         </div>
                         <div class="education-item">
                             <p class="institution">University of Tabriz</p>
                             <p>B.Sc. in Mechanical Engineering</p>
-                            <p><small>Tabriz, Iran | Sept 2012 - Sept 2016</small></p>
+                            <p><small>Tabriz, Iran | Sep 2012 — Sep 2016</small></p>
                         </div>
                     </div>
                     <div class="resume-column">
-                        <h3>Certifications</h3>
+                        <h3><i class="fas fa-certificate"></i>Certifications</h3>
                         <div class="certification-item">
-                           <p><strong>Robotics Specialization</strong></p>
-                           <p><small>University of Pennsylvania on Coursera</small></p>
+                            <p><strong>Robotics Specialization</strong></p>
+                            <p><small>University of Pennsylvania on Coursera</small></p>
                         </div>
-                         <div class="certification-item">
-                           <p><strong>Machine Learning & Deep Learning</strong></p>
-                           <p><small>Stanford University & DeepLearning.AI on Coursera</small></p>
+                        <div class="certification-item">
+                            <p><strong>Machine Learning &amp; Deep Learning</strong></p>
+                            <p><small>Stanford University &amp; DeepLearning.AI on Coursera</small></p>
                         </div>
-                         <div class="certification-item">
-                           <p><strong>Advanced Computer Vision with TensorFlow</strong></p>
+                        <div class="certification-item">
+                            <p><strong>Advanced Computer Vision with TensorFlow</strong></p>
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="resume-section" style="margin-top: 3rem;">
+                <div class="section-heading">
+                    <h2>Publications</h2>
+                </div>
+                <div class="publication-list">
+                    <div class="publication-card">
+                        <p class="publication-title">A Low-Cost, Compact, and Modular Robotic System for Automated Bottle Packing</p>
+                        <p class="publication-authors"><strong>Farshad Nozad Heravi*</strong>, Marcel Lahoud*, Gabriele Marchello, Lorenzo D'Acierno, Ferdinando Cannella</p>
+                        <p class="publication-venue">The 26th International Conference on Control, Automation, and Systems (ICCAS 2026)</p>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">The Future of Soft Material Assembly: An Intelligent System for Autonomous Sewing Process in Industries</p>
+                        <p class="publication-authors">Marcel Lahoud, Eleonora Fontana, Mohammad Farajtabar, Gabriele Marchello, Haider Abidi, <strong>Farshad Nozad Heravi</strong>, Lizhou Xu, Michele Martini, Mariapaola D'Imperio, Ferdinando Cannella</p>
+                        <p class="publication-venue">ASME 2025 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference (IDETC-CIE 2025)</p>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">ReDesignFX Novel Methodology: Application in the Context of Product Remanufacturing</p>
+                        <p class="publication-authors">António José Baptista, J.N. Ruivo, <strong>Farshad Nozad Heravi</strong>, Ferdinando Cannella, Gabriele Marchello</p>
+                        <p class="publication-venue">2025</p>
+                        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5272413" target="_blank" rel="noopener" class="btn btn-outline">View on SSRN</a>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">An Asynchronous Kalman Filter-Based State Estimation Approach for Rigid-Flexible Link Robotic Manipulators</p>
+                        <p class="publication-authors"><strong>Farshad N. Heravi</strong>, H. Moradi, L. Xu et al.</p>
+                        <p class="publication-venue">6th International Conference on Reconfigurable Mechanisms and Robots (ReMAR 2024)</p>
+                        <a href="https://ieeexplore.ieee.org/abstract/document/10617590" target="_blank" rel="noopener" class="btn btn-outline">View on IEEE Xplore</a>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">Vision-Based Path Planning for Autonomous Robotic Fabric Layering with a Sewing Machine</p>
+                        <p class="publication-authors">Marcel Lahoud, Gabriele Marchello, Eleonora Fontana, Amal Meddahi, Khelifa Baizid, <strong>Farshad Nozad Heravi</strong>, Haider Abidi, Mariapaola D'Imperio, Ferdinando Cannella</p>
+                        <p class="publication-venue">European Robotics Forum 2024 (Springer Proceedings in Advanced Robotics, Vol. 32)</p>
+                        <a href="https://link.springer.com/chapter/10.1007/978-3-031-76424-0_6" target="_blank" rel="noopener" class="btn btn-outline">View on SpringerLink</a>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">Development of a Flexible Assembly System for the World Robot Summit 2020 Assembly Challenge</p>
+                        <p class="publication-authors">Lizhou Xu, <strong>Farshad Nozad Heravi</strong>, Marcel Gabriel Lahoud, Gabriele Marchello, Mariapaola D'Imperio, Syed Haider Jawad Abidi, Mohammad Farajtabar, Michele Martini, Silvio Cocuzza, Massimiliano Scaccia, Ferdinando Cannella</p>
+                        <p class="publication-venue">Journal of Robotics and Mechatronics, Vol. 35, No. 1 (2023)</p>
+                        <a href="https://www.jstage.jst.go.jp/article/jrobomech/35/1/35_51/_article" target="_blank" rel="noopener" class="btn btn-outline">View on J-STAGE</a>
+                    </div>
+                    <div class="publication-card">
+                        <p class="publication-title">Control an SMA-Actuated Rotary Actuator by Fractional Order PID Controller</p>
+                        <p class="publication-authors">S. Samadi, A.Y. Koma, M.R. Zakerzadeh, <strong>Farshad Nozad Heravi</strong></p>
+                        <p class="publication-venue">5th RSI International Conference on Robotics and Mechatronics (ICRoM 2017)</p>
+                        <a href="https://ieeexplore.ieee.org/document/8466199/" target="_blank" rel="noopener" class="btn btn-outline">View on IEEE Xplore</a>
                     </div>
                 </div>
             </section>
@@ -71,16 +165,16 @@
 
     <footer class="main-footer">
         <div class="container">
-            <p>Get in touch:</p>
             <div class="social-icons">
-                <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:f.n.heravi@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/fheravi" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/farshad-heravi" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
+    <script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

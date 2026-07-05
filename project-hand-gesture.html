@@ -4,20 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hand Gesture Detection | Farshad Nozad Heravi</title>
+    <meta name="description" content="Real-time hand gesture recognition for human-robot interaction — 10 gestures, 39 engineered features, 8-architecture study, full MLOps pipeline. 99.47% test accuracy at 0.48 ms inference.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/project-hand-gesture.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://farshad-heravi.github.io/project-hand-gesture.html">
+    <meta property="og:title" content="Hand Gesture Detection | Farshad Nozad Heravi">
+    <meta property="og:description" content="Real-time hand gesture recognition for human-robot interaction — 10 gestures, 39 engineered features, 8-architecture study, full MLOps pipeline. 99.47% test accuracy at 0.48 ms inference.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/project_hand_gesture_detection_thumbnail.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -41,7 +54,7 @@
 
             <!-- Hero Media -->
             <div class="video-container">
-                <iframe width="100%" height="450" style="max-width: 800px; border-radius: 8px; display: block; margin: 0 auto; border: 1px solid #ddd;"
+                <iframe
                     src="https://www.youtube.com/embed/JbhiD4TYPnU" 
                     title="Hand Gesture Detection Demo"
                     frameborder="0" 
@@ -56,10 +69,10 @@
                 <div class="overview-grid">
                     <div>
                         <h3><i class="fas fa-bullseye"></i> The Challenge & My Objective</h3>
-                        <p style="text-align: justify;">
+                        <p>
                             Traditional interfaces for controlling robots, like joysticks or keyboards, can be cumbersome and non-intuitive. For seamless human-robot collaboration, especially in dynamic industrial environments, a more natural communication method is needed.
                         </p>
-                        <p style="text-align: justify;">
+                        <p>
                             The objective of this project was to develop a <b>production-ready hand gesture detection system</b> capable of recognizing 10 distinct hand gestures in real-time with exceptional accuracy. This comprehensive machine learning project featured a complete end-to-end pipeline from data collection to deployment, utilizing advanced techniques from computer vision, deep learning, and software engineering fields.
                         </p>
                     </div>
@@ -82,7 +95,7 @@
                  <!-- My Contribution Section -->
                 <div style="margin-top: 2rem;">
                      <h3><i class="fas fa-user-cog"></i> My Contribution</h3>
-                     <p style="text-align: justify;">I executed this comprehensive project from A to Z, developing a production-ready machine learning system. The project included designing 8 different neural network architectures, implementing an interactive data collection GUI, engineering 39 discriminative features from hand landmarks, conducting systematic model evaluation, and building a complete MLOps pipeline with Weights & Biases integration. Future work includes integrating this system with a UR5e robotic arm using <a href="https://moveit.picknik.ai/humble/doc/examples/realtime_servo/realtime_servo_tutorial.html" target="_blank" >MoveIt Servo</a> for real-time robot control.</p>
+                     <p>I executed this comprehensive project from A to Z, developing a production-ready machine learning system. The project included designing 8 different neural network architectures, implementing an interactive data collection GUI, engineering 39 discriminative features from hand landmarks, conducting systematic model evaluation, and building a complete MLOps pipeline with Weights & Biases integration. Future work includes integrating this system with a UR5e robotic arm using <a href="https://moveit.picknik.ai/humble/doc/examples/realtime_servo/realtime_servo_tutorial.html" target="_blank" >MoveIt Servo</a> for real-time robot control.</p>
                 </div>
             </section>
             
@@ -92,26 +105,26 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item">
                         <h3>Professional Data Collection & Processing Pipeline</h3>
-                        <p style="text-align: justify;">I developed a <b>comprehensive data collection system</b> featuring an interactive GUI with real-time feedback for auto-labeled data collection in both single and continuous modes. The dataset consists of <b>2,500 samples (250 per gesture class)</b> for 10 distinct hand gestures, collected under various lighting and environmental conditions. I implemented <b>automated quality checks and statistics</b> to ensure data integrity, plus <b>advanced augmentation techniques</b> including geometric transformations (rotation, scaling, translation), photometric adjustments (brightness, contrast, noise), and feature-level augmentation. The system includes comprehensive data validation and engineered <b>39 discriminative features</b> from MediaPipe hand landmarks, including distances between key landmarks, angles between fingers, normalized finger lengths, and hand orientation.</p>
+                        <p>I developed a <b>comprehensive data collection system</b> featuring an interactive GUI with real-time feedback for auto-labeled data collection in both single and continuous modes. The dataset consists of <b>2,500 samples (250 per gesture class)</b> for 10 distinct hand gestures, collected under various lighting and environmental conditions. I implemented <b>automated quality checks and statistics</b> to ensure data integrity, plus <b>advanced augmentation techniques</b> including geometric transformations (rotation, scaling, translation), photometric adjustments (brightness, contrast, noise), and feature-level augmentation. The system includes comprehensive data validation and engineered <b>39 discriminative features</b> from MediaPipe hand landmarks, including distances between key landmarks, angles between fingers, normalized finger lengths, and hand orientation.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Comprehensive Neural Network Architecture Study</h3>
-                        <p style="text-align: justify;">I conducted a <b>systematic evaluation of 8 different neural network architectures</b>, ranging from ultra-lightweight (10K parameters) to massive models (43M parameters). This comprehensive study included Tiny (10K), Small (27K), Medium (351K), Large (6.6M), XLarge (26.4M), Deep (1.7M), Wide (105M), and Massive (43M) parameter models. I implemented <b>advanced regularization techniques</b> including dropout, weight decay, and early stopping, with complete <b>Weights & Biases integration</b> for experiment tracking. The study revealed that models with 25K-350K parameters offer optimal balance between accuracy and efficiency, with the Small model (27K parameters) achieving perfect accuracy with the fastest inference time.</p>
+                        <p>I conducted a <b>systematic evaluation of 8 different neural network architectures</b>, ranging from ultra-lightweight (10K parameters) to massive models (43M parameters). This comprehensive study included Tiny (10K), Small (27K), Medium (351K), Large (6.6M), XLarge (26.4M), Deep (1.7M), Wide (105M), and Massive (43M) parameter models. I implemented <b>advanced regularization techniques</b> including dropout, weight decay, and early stopping, with complete <b>Weights & Biases integration</b> for experiment tracking. The study revealed that models with 25K-350K parameters offer optimal balance between accuracy and efficiency, with the Small model (27K parameters) achieving perfect accuracy with the fastest inference time.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Advanced Training & Optimization</h3>
-                        <p style="text-align: justify;">I implemented <b>sophisticated training procedures</b> including cosine annealing with warm restarts for learning rate scheduling, comprehensive overfitting analysis, and detailed convergence pattern studies. The training process utilized <b>NVIDIA RTX A4000 GPU</b> with CUDA acceleration, achieving ~15 minutes training time for the complete architecture comparison. I conducted <b>detailed overfitting analysis</b> revealing that most models show signs of overfitting to the validation set, with the Deep model (2.7M parameters) demonstrating the healthiest training with the largest train/validation loss gap (0.073). All models achieved 100% validation accuracy within 2-36 epochs, with rapid convergence patterns indicating dataset simplicity.</p>
+                        <p>I implemented <b>sophisticated training procedures</b> including cosine annealing with warm restarts for learning rate scheduling, comprehensive overfitting analysis, and detailed convergence pattern studies. The training process utilized <b>NVIDIA RTX A4000 GPU</b> with CUDA acceleration, achieving ~15 minutes training time for the complete architecture comparison. I conducted <b>detailed overfitting analysis</b> revealing that most models show signs of overfitting to the validation set, with the Deep model (2.7M parameters) demonstrating the healthiest training with the largest train/validation loss gap (0.073). All models achieved 100% validation accuracy within 2-36 epochs, with rapid convergence patterns indicating dataset simplicity.</p>
                     </div>
                 </div>
                 
                 <!-- System Architecture Flowchart -->
-                <div class="architecture-flowchart" style="margin: 2rem 0; text-align: center;">
-                    <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);"><i class="fas fa-sitemap"></i> Complete System Architecture Pipeline</h3>
-                    <div style="background: var(--card-bg-color); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color);">
-                        <img src="media/images/project_hand_gesture_flowchart.png" 
+                <div class="architecture-flowchart">
+                    <h3><i class="fas fa-sitemap"></i> Complete System Architecture Pipeline</h3>
+                    <div class="flowchart-panel">
+                        <img loading="lazy" src="media/images/project_hand_gesture_flowchart.png" 
                              alt="Hand Gesture Detection System Architecture Flowchart" 
                              style="width: 100%; max-width: 800px; height: auto; border-radius: 8px;">
-                        <p style="margin-top: 1rem; color: #666; font-size: 0.9rem; text-align: center;">
+                        <p>
                             <strong>Complete ML Pipeline:</strong> From camera input through MediaPipe hand detection, feature engineering, deep neural network processing, to final gesture prediction output.
                         </p>
                     </div>
@@ -124,84 +137,84 @@
                 <div class="performance-grid">
                     <div class="performance-item">
                         <h3><i class="fas fa-chart-line"></i> Complete Architecture Comparison Study</h3>
-                        <p style="text-align: justify;">I conducted a systematic evaluation of 8 different neural network architectures, ranging from ultra-lightweight (10K parameters) to massive models (43M parameters). The comprehensive study revealed optimal performance characteristics and identified the sweet spot for production deployment.</p>
+                        <p>I conducted a systematic evaluation of 8 different neural network architectures, ranging from ultra-lightweight (10K parameters) to massive models (43M parameters). The comprehensive study revealed optimal performance characteristics and identified the sweet spot for production deployment.</p>
                         
                         <div class="model-comparison-table">
-                            <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+                            <table>
                                 <thead>
-                                    <tr style="background-color: #f8f9fa;">
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Model</th>
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Parameters</th>
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Accuracy</th>
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Inference Time</th>
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Throughput</th>
-                                        <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Best Use Case</th>
+                                    <tr>
+                                        <th>Model</th>
+                                        <th>Parameters</th>
+                                        <th>Accuracy</th>
+                                        <th>Inference Time</th>
+                                        <th>Throughput</th>
+                                        <th>Best Use Case</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Tiny</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">10,217</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">99.47%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">0.49ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">205K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Edge devices</td>
+                                        <td><strong>Tiny</strong></td>
+                                        <td>10,217</td>
+                                        <td>99.47%</td>
+                                        <td>0.49ms</td>
+                                        <td>205K samples/sec</td>
+                                        <td>Edge devices</td>
                                     </tr>
-                                    <tr style="background-color: #e8f5e8;">
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Small (Best)</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">27,529</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>100%</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>0.48ms</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>207K samples/sec</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Production</strong></td>
-                                    </tr>
-                                    <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Medium</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">351,177</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">100%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">0.59ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">169K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Balanced performance</td>
+                                    <tr class="highlight-row">
+                                        <td><strong>Small (Best)</strong></td>
+                                        <td>27,529</td>
+                                        <td><strong>100%</strong></td>
+                                        <td><strong>0.48ms</strong></td>
+                                        <td><strong>207K samples/sec</strong></td>
+                                        <td><strong>Production</strong></td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Large</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">6,626,249</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">100%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">0.90ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">111K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">High accuracy needs</td>
+                                        <td><strong>Medium</strong></td>
+                                        <td>351,177</td>
+                                        <td>100%</td>
+                                        <td>0.59ms</td>
+                                        <td>169K samples/sec</td>
+                                        <td>Balanced performance</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>XLarge</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">26,443,721</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">100%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">1.03ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">97K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Research applications</td>
+                                        <td><strong>Large</strong></td>
+                                        <td>6,626,249</td>
+                                        <td>100%</td>
+                                        <td>0.90ms</td>
+                                        <td>111K samples/sec</td>
+                                        <td>High accuracy needs</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Deep</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">1,740,073</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">99.47%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">1.20ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">83K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Complex patterns</td>
+                                        <td><strong>XLarge</strong></td>
+                                        <td>26,443,721</td>
+                                        <td>100%</td>
+                                        <td>1.03ms</td>
+                                        <td>97K samples/sec</td>
+                                        <td>Research applications</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Wide</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">105,538,121</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">100%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">3.25ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">31K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Maximum capacity</td>
+                                        <td><strong>Deep</strong></td>
+                                        <td>1,740,073</td>
+                                        <td>99.47%</td>
+                                        <td>1.20ms</td>
+                                        <td>83K samples/sec</td>
+                                        <td>Complex patterns</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Massive</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">43,239,369</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">99.47%</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">1.56ms</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">64K samples/sec</td>
-                                        <td style="border: 1px solid #ddd; padding: 8px;">Comparison baseline</td>
+                                        <td><strong>Wide</strong></td>
+                                        <td>105,538,121</td>
+                                        <td>100%</td>
+                                        <td>3.25ms</td>
+                                        <td>31K samples/sec</td>
+                                        <td>Maximum capacity</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Massive</strong></td>
+                                        <td>43,239,369</td>
+                                        <td>99.47%</td>
+                                        <td>1.56ms</td>
+                                        <td>64K samples/sec</td>
+                                        <td>Comparison baseline</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -238,55 +251,55 @@
                 <div class="training-analysis" style="margin-top: 2rem;">
                     <h3><i class="fas fa-graduation-cap"></i> Training Dynamics & Overfitting Analysis</h3>
                     <div class="training-grid">
-                        <div class="training-item" style="background: var(--card-bg-color); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <div class="training-item">
                             <h4>Individual Model Training Dynamics</h4>
-                            <table style="width: 100%; font-size: 0.9rem; border-collapse: collapse;">
+                            <table>
                                 <thead>
-                                    <tr style="background-color: #f8f9fa;">
-                                        <th style="border: 1px solid #ddd; padding: 6px; text-align: left;">Model</th>
-                                        <th style="border: 1px solid #ddd; padding: 6px; text-align: left;">Convergence</th>
-                                        <th style="border: 1px solid #ddd; padding: 6px; text-align: left;">Loss Gap</th>
-                                        <th style="border: 1px solid #ddd; padding: 6px; text-align: left;">Status</th>
+                                    <tr>
+                                        <th>Model</th>
+                                        <th>Convergence</th>
+                                        <th>Loss Gap</th>
+                                        <th>Status</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 6px;"><strong>Moderate</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">Epoch 5</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">0.017</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">⚠️ Mild</td>
+                                        <td><strong>Moderate</strong></td>
+                                        <td>Epoch 5</td>
+                                        <td>0.017</td>
+                                        <td>⚠️ Mild</td>
                                     </tr>
-                                    <tr style="background-color: #e8f5e8;">
-                                        <td style="border: 1px solid #ddd; padding: 6px;"><strong>Deep (Best)</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">Epoch 4</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">0.073</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">✅ Best Generalization</td>
-                                    </tr>
-                                    <tr>
-                                        <td style="border: 1px solid #ddd; padding: 6px;"><strong>Wide</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">Epoch 2</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">0.013</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">⚠️ Mild</td>
+                                    <tr class="highlight-row">
+                                        <td><strong>Deep (Best)</strong></td>
+                                        <td>Epoch 4</td>
+                                        <td>0.073</td>
+                                        <td>✅ Best Generalization</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 6px;"><strong>Balanced</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">Epoch 36</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">0.014</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">⚠️ Slight</td>
+                                        <td><strong>Wide</strong></td>
+                                        <td>Epoch 2</td>
+                                        <td>0.013</td>
+                                        <td>⚠️ Mild</td>
                                     </tr>
                                     <tr>
-                                        <td style="border: 1px solid #ddd; padding: 6px;"><strong>Compact</strong></td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">Epoch 23</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">0.014</td>
-                                        <td style="border: 1px solid #ddd; padding: 6px;">⚠️ Slight</td>
+                                        <td><strong>Balanced</strong></td>
+                                        <td>Epoch 36</td>
+                                        <td>0.014</td>
+                                        <td>⚠️ Slight</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Compact</strong></td>
+                                        <td>Epoch 23</td>
+                                        <td>0.014</td>
+                                        <td>⚠️ Slight</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
                         
-                        <div class="training-item" style="background: var(--card-bg-color); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <div class="training-item">
                             <h4>Key Training Insights</h4>
-                            <ul style="font-size: 0.9rem;">
+                            <ul>
                                 <li><strong>🚀 Rapid Convergence:</strong> All models achieved 100% validation accuracy within 2-36 epochs</li>
                                 <li><strong>📊 Overfitting Analysis:</strong> Deep model showed healthiest training with largest train/val loss gap (0.073)</li>
                                 <li><strong>⚡ Learning Rate Optimization:</strong> Cosine annealing with warm restarts provided smooth convergence</li>
@@ -305,7 +318,7 @@
                 <div class="gesture-grid">
                     <div class="gesture-item">
                         <h3><i class="fas fa-hand-paper"></i> Supported Hand Gestures</h3>
-                        <p style="text-align: justify;">The system recognizes <b>10 distinct hand gestures</b> with high accuracy, each designed for specific human-robot interaction scenarios:</p>
+                        <p>The system recognizes <b>10 distinct hand gestures</b> with high accuracy, each designed for specific human-robot interaction scenarios:</p>
                         
                         <div class="gesture-list">
                             <div class="gesture-row">
@@ -444,7 +457,7 @@
                         </ul>
                         
                         <h4 style="margin-top: 1.5rem;"><i class="fas fa-code"></i> Integration Example</h4>
-                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        <div class="mini-card" style="font-family: var(--font-mono); font-size: 0.88rem; overflow-x: auto;">
                             <code>
 # Robot Control Integration<br>
 from hand_gesture_detection import HandGestureDetector<br><br>
@@ -469,11 +482,11 @@ if prediction and prediction.confidence > 0.8:<br>
                             ['media/images/project_learning_curves_balanced_regularized.png', 'media/images/project_learning_curves_compact_regularized.png', 'media/images/project_learning_curves_moderate_regularized.png', 'media/images/project_learning_curves_wide_regularized.png'],
                             ['Model 4 (Balanced) - Perfect accuracy with stable convergence over 36 epochs', 'Model 5 (Compact) - Efficient learning with minimal overfitting in 23 epochs', 'Model 1 (Moderate) - Balanced performance with slight overfitting in 5 epochs', 'Model 3 (Wide) - Rapid convergence but potential overfitting in just 2 epochs'],
                             ['Balanced Model', 'Compact Model', 'Moderate Model', 'Wide Model'])">
-                        <img src="media/images/project_learning_curves_deep_regularized.png" 
+                        <img loading="lazy" src="media/images/project_learning_curves_deep_regularized.png" 
                             alt="8-Architecture Training Analysis showing model comparison">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">8-Architecture Training Analysis</h4>
+                            <h4>8-Architecture Training Analysis</h4>
                         </div>
                     </div>
 
@@ -483,11 +496,11 @@ if prediction and prediction.confidence > 0.8:<br>
                             'Confusion matrix for the best generalizing model (Deep Regularized, 2.7M parameters) showing 99.47% test accuracy. The matrix reveals near-perfect classification across all 10 gesture classes with minimal misclassifications, indicating robust feature learning and excellent generalization capabilities.',
                             [],
                             [])">
-                        <img src="media/images/project_hand_confusion_matrix_deep_regularized.png" 
+                        <img loading="lazy" src="media/images/project_hand_confusion_matrix_deep_regularized.png" 
                         alt="Confusion matrix showing model performance">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">Confusion Matrix (99.47% Accuracy)</h4>
+                            <h4>Confusion Matrix (99.47% Accuracy)</h4>
                         </div>
                     </div>
 
@@ -501,7 +514,7 @@ if prediction and prediction.confidence > 0.8:<br>
                         alt="Complete MLOps pipeline diagram">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">Complete MLOps Pipeline</h4>
+                            <h4>Complete MLOps Pipeline</h4>
                         </div>
                     </div> -->
                 </div>
@@ -546,18 +559,19 @@ if prediction and prediction.confidence > 0.8:<br>
 
     <footer class="main-footer">
         <div class="container">
-             <p><a href="projects.html" style="color: white; text-decoration: underline;">Back to All Projects</a></p>
+             <p><a href="projects.html"><i class="fas fa-arrow-left"></i> Back to All Projects</a></p>
             <div class="social-icons">
                 <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
                 <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
     <!-- JavaScript for Modal Functionality -->
     <script src="modal-gallery.js"></script>
+<script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

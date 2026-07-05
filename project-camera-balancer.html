@@ -4,20 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Two-DoF Camera Balancer | Farshad Nozad Heravi</title>
+    <meta name="description" content="Embedded 2-DoF camera stabilization system for mobile robots on uneven terrain — Kalman-filter sensor fusion and PID control on Arduino with ROS 2 integration, field-tested on Spot, Go2, and a Summit rover.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/project-camera-balancer.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://farshad-heravi.github.io/project-camera-balancer.html">
+    <meta property="og:title" content="Two-DoF Camera Balancer | Farshad Nozad Heravi">
+    <meta property="og:description" content="Embedded 2-DoF camera stabilization system for mobile robots on uneven terrain — Kalman-filter sensor fusion and PID control on Arduino with ROS 2 integration, field-tested on Spot, Go2, and a Summit rover.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/project_camera_balancer_img1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -41,7 +54,7 @@
 
             <!-- Hero Media -->
             <section class="project-hero-media">
-                <img src="media/images/project_camera_balancer_img2.jpg"
+                <img loading="lazy" src="media/images/project_camera_balancer_img2.jpg"
                     alt="Camera balancer installed on top of the rover" 
                     style="width:80%; border-radius: 8px; display: block; margin: 0 auto;">
             </section>
@@ -52,10 +65,10 @@
                 <div class="overview-grid">
                     <div>
                         <h3><i class="fas fa-industry"></i>The Challenge & My Objective</h3>
-                        <p style="text-align: justify;">
+                        <p>
                             Wheeled robots operating in unstructured environments, such as the historical archeological site of Pompeii, face a significant challenge: uneven terrain induces severe roll and pitch movements. This motion results in blurred images and unstable video feeds, rendering vision-based tasks like automated defect detection ineffective.
                         </p>
-                        <p style="text-align: justify;">
+                        <p>
                             The objective of this project was to design and build a compact, low-cost, and effective <b>2-DoF camera stabilization system</b>. The goal was to actively compensate for the rover's inclinations in real-time, providing a consistently level and stable platform for its cameras to ensure blur-free image captures.
                         </p>
                     </div>
@@ -75,7 +88,7 @@
                  <!-- My Contribution Section -->
                 <div style="margin-top: 2rem;">
                      <h3><i class="fas fa-user-cog"></i> My Contribution</h3>
-                     <p style="text-align: justify;">I was responsible for the embedded software development of the camera balancer system. My core contributions were the design of a Kalman filter for robust state estimation and the implementation of the real-time PID control loop on the Arduino UNO board.</p>
+                     <p>I was responsible for the embedded software development of the camera balancer system. My core contributions were the design of a Kalman filter for robust state estimation and the implementation of the real-time PID control loop on the Arduino UNO board.</p>
                 </div>
             </section>
             
@@ -85,11 +98,11 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item">
                         <h3>Hardware Design & Integration</h3>
-                        <p style="text-align: justify;">The system was designed in SolidWorks and fabricated using 3D printing. The hardware consists of an Arduino UNO as the main microcontroller, two BNO055 IMUs for orientation sensing, and two DC motors to actuate the roll and pitch axes. An L298N H-bridge motor driver interfaces with the Arduino to provide sufficient current to the motors. The entire control loop runs on the Arduino, which communicates its state and receives high-level commands from a host computer via a ROS2 serial connection.</p>
+                        <p>The system was designed in SolidWorks and fabricated using 3D printing. The hardware consists of an Arduino UNO as the main microcontroller, two BNO055 IMUs for orientation sensing, and two DC motors to actuate the roll and pitch axes. An L298N H-bridge motor driver interfaces with the Arduino to provide sufficient current to the motors. The entire control loop runs on the Arduino, which communicates its state and receives high-level commands from a host computer via a ROS2 serial connection.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Embedded PID Controller</h3>
-                        <p style="text-align: justify;">The heart of the system is a real-time <b>PID control loop</b> running entirely on the Arduino UNO. In each cycle, the loop: (i) Reads the latest IMU data. (ii) Processes it through the Kalman filter to obtain a clean estimate of the roll and pitch angles. (iii) Compares these angles to the desired setpoint (0 degrees, or visual servoing input). (iv) The PID controller then calculates the required motor output to compensate for the error, ensuring the camera platform remains stable and aligned with the desired direction as the base moves.</p>
+                        <p>The heart of the system is a real-time <b>PID control loop</b> running entirely on the Arduino UNO. In each cycle, the loop: (i) Reads the latest IMU data. (ii) Processes it through the Kalman filter to obtain a clean estimate of the roll and pitch angles. (iii) Compares these angles to the desired setpoint (0 degrees, or visual servoing input). (iv) The PID controller then calculates the required motor output to compensate for the error, ensuring the camera platform remains stable and aligned with the desired direction as the base moves.</p>
                     </div>
                 </div>
             </section>
@@ -102,11 +115,11 @@
                     <div class="gallery-item" onclick="openModal('media/images/project_camera_balancer_img6.png',
                             'CAD of the Camera Balancer',
                             'Detailed CAD rendering showing the complete assembly of the Camera Balancer.')">
-                        <img src="media/images/project_camera_balancer_img6.png" 
+                        <img loading="lazy" src="media/images/project_camera_balancer_img6.png" 
                         alt="The CAD of the camera balancer">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">CAD of the Camera Balancer</h4>
+                            <h4>CAD of the Camera Balancer</h4>
                         </div>
                     </div>
 
@@ -117,38 +130,38 @@
                              ['media/images/DDB_ros_map.png'],
                              ['ROS node architecture showing the distributed system where camera and vision nodes run on the rover\'s NUC PC, while the controller node runs on the Arduino board. The nodes communicate over serial communication, with the PC handling sensor data processing and the Arduino executing real-time control algorithms for motor actuation.'],
                              ['ROS Node Architecture'])">
-                        <img src="media/images/DDB_schematics.png" 
+                        <img loading="lazy" src="media/images/DDB_schematics.png" 
                         alt="The SW & HW schematics">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">Control and ROS Flowcharts</h4>
+                            <h4>Control and ROS Flowcharts</h4>
                         </div>
                     </div>
 
                     <div class="gallery-item" onclick="openModal('media/videos/testing_ddb_on_spot.mp4',
                         'Camera Balancer in Action - Spot',
-                        'Real-time demonstration of the camera balancer installed on Spot robot, stabilizing the camera platform while the robot moves over obstacles. The performance of the system compared to the wheeled rover was significantly worse due to impulse accelerations caused by the robot\'s movement.')")>
-                        <img src="media/images/testing_ddb_thumbnail.png" alt="Camera balancer in action">
+                        'Real-time demonstration of the camera balancer installed on Spot robot, stabilizing the camera platform while the robot moves over obstacles. The performance of the system compared to the wheeled rover was significantly worse due to impulse accelerations caused by the robot\'s movement.')">
+                        <img loading="lazy" src="media/images/testing_ddb_thumbnail.png" alt="Camera balancer in action">
                         <div class="image-description">
-                            <h4 style="text-align: center;">Camera Balancer in Action Spot</h4>
+                            <h4>Camera Balancer in Action Spot</h4>
                         </div>
                     </div>
 
                     <div class="gallery-item" onclick="openModal('media/videos/testing_ddb_on_Go2.mp4',
                         'Camera Balancer in Action - Go2',
-                        'Testing the camera balancer on Go2 legged robot. The test was aimed to record sensor reading while the robot walk over flat surface in order to improve the performance of the controller.')")>
-                        <img src="media/images/testing_ddb_thumbnail_go2.png" alt="Camera balancer in action">
+                        'Testing the camera balancer on Go2 legged robot. The test was aimed to record sensor reading while the robot walk over flat surface in order to improve the performance of the controller.')">
+                        <img loading="lazy" src="media/images/testing_ddb_thumbnail_go2.png" alt="Camera balancer in action">
                         <div class="image-description">
-                            <h4 style="text-align: center;">Camera Balancer in Action Go2</h4>
+                            <h4>Camera Balancer in Action Go2</h4>
                         </div>
                     </div>
 
                     <div class="gallery-item" onclick="openModal('media/videos/testing_ddb_on_rover.mp4',
                         'Camera Balancer in Action - Summit rover',
-                        'Testing the camera balancer on wheeled rover. The test was aimed to record videos from the walls of Pompeii historical site in order to perform defect detection.')")>
-                        <img src="media/images/testing_ddb_thumbnail_summit.png" alt="Camera balancer in action - summit">
+                        'Testing the camera balancer on wheeled rover. The test was aimed to record videos from the walls of Pompeii historical site in order to perform defect detection.')">
+                        <img loading="lazy" src="media/images/testing_ddb_thumbnail_summit.png" alt="Camera balancer in action - summit">
                         <div class="image-description">
-                            <h4 style="text-align: center;">Camera Balancer in Action Summit</h4>
+                            <h4>Camera Balancer in Action Summit</h4>
                         </div>
                     </div>
                 </div>
@@ -193,18 +206,19 @@
 
     <footer class="main-footer">
         <div class="container">
-             <p><a href="projects.html" style="color: white; text-decoration: underline;">Back to All Projects</a></p>
+             <p><a href="projects.html"><i class="fas fa-arrow-left"></i> Back to All Projects</a></p>
             <div class="social-icons">
                 <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
                 <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
     <!-- JavaScript for Modal Functionality -->
     <script src="modal-gallery.js"></script>
+<script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

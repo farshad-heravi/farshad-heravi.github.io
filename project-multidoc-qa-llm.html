@@ -4,20 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Multidoc Q&A LLM | Farshad Nozad Heravi</title>
+    <meta name="description" content="Privacy-first multi-document question answering running entirely on local hardware — RAG pipeline with TF-IDF retrieval and local LLMs via Ollama, with source-cited answers.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/project-multidoc-qa-llm.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://farshad-heravi.github.io/project-multidoc-qa-llm.html">
+    <meta property="og:title" content="Personal Multidoc Q&A LLM | Farshad Nozad Heravi">
+    <meta property="og:description" content="Privacy-first multi-document question answering running entirely on local hardware — RAG pipeline with TF-IDF retrieval and local LLMs via Ollama, with source-cited answers.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/projects_personal_llm_thumbnail.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -41,7 +54,7 @@
 
             <!-- Hero Media -->
             <div class="video-container">
-                <iframe width="100%" height="450" style="max-width: 800px; border-radius: 8px; display: block; margin: 0 auto; border: 1px solid #ddd;"
+                <iframe
                     src="https://www.youtube.com/embed/8fGkAxW2D7U" 
                     title="Personal Multidoc Q&A LLM Demo"
                     frameborder="0" 
@@ -56,10 +69,10 @@
                 <div class="overview-grid">
                     <div>
                         <h3><i class="fas fa-bullseye"></i> The Challenge & My Objective</h3>
-                        <p style="text-align: justify;">
+                        <p>
                             In today's data-driven world, professionals need to quickly extract insights from multiple documents, PDFs, and web content. However, existing solutions often compromise privacy by sending sensitive documents to external APIs, and they lack the ability to analyze multiple documents simultaneously while providing source citations.
                         </p>
-                        <p style="text-align: justify;">
+                        <p>
                             The objective of this project was to develop a <b>privacy-first, multi-document question-answering system</b> that runs entirely on local hardware using Ollama and local LLMs. The system needed to support multiple PDF documents and web URLs simultaneously, provide intelligent document search with TF-IDF vectorization, and deliver AI-generated answers with proper source citations - all while maintaining complete data privacy.
                         </p>
                     </div>
@@ -68,7 +81,7 @@
                         <ul>
                             <li><b>Privacy-First Architecture</b> - All processing happens locally, no external APIs</li>
                             <li><b>Multi-Document Support</b> - Simultaneous analysis of multiple PDFs and URLs</li>
-                            <li><b>RAG-based pipeline</b> - combines retrieval and generation for grounded answers.
+                            <li><b>RAG-based pipeline</b> - combines retrieval and generation for grounded answers</li>
                             <li><b>Intelligent Search</b> - TF-IDF vectorization for relevant context retrieval</li>
                             <li><b>Source Citations</b> - Document names and page references for all answers</li>
                             <li><b>Dynamic Document Management</b> - Add/remove documents during sessions</li>
@@ -84,7 +97,7 @@
                  <!-- My Contribution Section -->
                 <div style="margin-top: 2rem;">
                      <h3><i class="fas fa-user-cog"></i> My Contribution</h3>
-                     <p style="text-align: justify;">I developed this comprehensive document analysis system from scratch, implementing the complete pipeline from document processing to AI-powered question answering. My contributions included designing the TF-IDF-based document search system, deploying local LLMs and integrating them with the system, implementing robust error handling and fallback mechanisms, and creating an intuitive Streamlit interface with real-time document management capabilities.</p>
+                     <p>I developed this comprehensive document analysis system from scratch, implementing the complete pipeline from document processing to AI-powered question answering. My contributions included designing the TF-IDF-based document search system, deploying local LLMs and integrating them with the system, implementing robust error handling and fallback mechanisms, and creating an intuitive Streamlit interface with real-time document management capabilities.</p>
                 </div>
             </section>
             
@@ -94,45 +107,45 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item">
                         <h3>Document Processing Pipeline</h3>
-                        <p style="text-align: justify;">I implemented a <b>comprehensive document processing pipeline</b> that handles multiple file types and sources. The system uses PyPDF2 for primary PDF text extraction with pdfplumber as a fallback for complex PDF structures. For web content, I integrated requests and BeautifulSoup4 for robust HTML parsing and text extraction. The pipeline includes intelligent text chunking with page tracking, ensuring that source citations remain accurate. All documents are processed and vectorized using TF-IDF with 5000 maximum features and bigram support for enhanced semantic search capabilities.</p>
+                        <p>I implemented a <b>comprehensive document processing pipeline</b> that handles multiple file types and sources. The system uses PyPDF2 for primary PDF text extraction with pdfplumber as a fallback for complex PDF structures. For web content, I integrated requests and BeautifulSoup4 for robust HTML parsing and text extraction. The pipeline includes intelligent text chunking with page tracking, ensuring that source citations remain accurate. All documents are processed and vectorized using TF-IDF with 5000 maximum features and bigram support for enhanced semantic search capabilities.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Local LLM Integration & Multi-Model Support</h3>
-                        <p style="text-align: justify;">I developed a <b>robust LLM integration system</b> using Ollama with multiple fallback mechanisms including CLI, Python API, and Chat API interfaces. The system automatically detects available models and provides recommendations (llama3.2:3b for best balance, phi3:mini for speed, gemma:2b for lightweight deployment). I implemented comprehensive error handling with user guidance for model installation and troubleshooting. The system supports real-time model switching and provides performance monitoring with response time tracking and optimization suggestions.</p>
+                        <p>I developed a <b>robust LLM integration system</b> using Ollama with multiple fallback mechanisms including CLI, Python API, and Chat API interfaces. The system automatically detects available models and provides recommendations (llama3.2:3b for best balance, phi3:mini for speed, gemma:2b for lightweight deployment). I implemented comprehensive error handling with user guidance for model installation and troubleshooting. The system supports real-time model switching and provides performance monitoring with response time tracking and optimization suggestions.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Intelligent Search & Context Retrieval</h3>
-                        <p style="text-align: justify;">I engineered a <b>sophisticated search system</b> using TF-IDF vectorization and cosine similarity matching to find the most relevant document sections for each query. The system retrieves the top 3 most relevant contexts and combines them intelligently for comprehensive answers. I implemented dynamic document management allowing users to add/remove documents during sessions without losing existing context. The search system includes confidence scoring and relevance ranking to ensure high-quality context retrieval for accurate AI responses.</p>
+                        <p>I engineered a <b>sophisticated search system</b> using TF-IDF vectorization and cosine similarity matching to find the most relevant document sections for each query. The system retrieves the top 3 most relevant contexts and combines them intelligently for comprehensive answers. I implemented dynamic document management allowing users to add/remove documents during sessions without losing existing context. The search system includes confidence scoring and relevance ranking to ensure high-quality context retrieval for accurate AI responses.</p>
                     </div>
                 </div>
                 
                 <!-- System Architecture Flowchart -->
-                <div class="architecture-flowchart" style="margin: 2rem 0; text-align: center;">
-                    <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);"><i class="fas fa-sitemap"></i> Complete System Architecture</h3>
-                    <div style="background: var(--card-bg-color); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color);">
-                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0;">
-                            <div style="background: #e3f2fd; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <i class="fas fa-file-pdf" style="font-size: 2rem; color: #1976d2; margin-bottom: 0.5rem;"></i>
+                <div class="architecture-flowchart">
+                    <h3><i class="fas fa-sitemap"></i> Complete System Architecture</h3>
+                    <div class="flowchart-panel">
+                        <div class="pipeline-steps">
+                            <div class="pipeline-step">
+                                <i class="fas fa-file-pdf"></i>
                                 <h4>PDF Processing</h4>
-                                <p style="font-size: 0.9rem; margin: 0;">PyPDF2 + pdfplumber</p>
+                                <p>PyPDF2 + pdfplumber</p>
                             </div>
-                            <div style="background: #e8f5e8; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <i class="fas fa-globe" style="font-size: 2rem; color: #388e3c; margin-bottom: 0.5rem;"></i>
+                            <div class="pipeline-step">
+                                <i class="fas fa-globe"></i>
                                 <h4>Web Content</h4>
-                                <p style="font-size: 0.9rem; margin: 0;">BeautifulSoup4</p>
+                                <p>BeautifulSoup4</p>
                             </div>
-                            <div style="background: #fff3e0; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <i class="fas fa-search" style="font-size: 2rem; color: #f57c00; margin-bottom: 0.5rem;"></i>
+                            <div class="pipeline-step">
+                                <i class="fas fa-search"></i>
                                 <h4>TF-IDF Search</h4>
-                                <p style="font-size: 0.9rem; margin: 0;">scikit-learn</p>
+                                <p>scikit-learn</p>
                             </div>
-                            <div style="background: #fce4ec; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <i class="fas fa-robot" style="font-size: 2rem; color: #c2185b; margin-bottom: 0.5rem;"></i>
+                            <div class="pipeline-step">
+                                <i class="fas fa-robot"></i>
                                 <h4>Local LLM</h4>
-                                <p style="font-size: 0.9rem; margin: 0;">Ollama Integration</p>
+                                <p>Ollama Integration</p>
                             </div>
                         </div>
-                        <p style="margin-top: 1rem; color: #666; font-size: 0.9rem; text-align: center;">
+                        <p>
                             <strong>Complete Pipeline:</strong> From document upload through text extraction, vectorization, intelligent search, to AI-powered question answering with source citations.
                         </p>
                     </div>
@@ -203,7 +216,7 @@
             <section class="model-recommendations">
                 <h2>Recommended LLM Models</h2>
                 <div class="model-grid">
-                    <div class="model-item" style="background: #e8f5e8; padding: 1.5rem; border-radius: 8px; border: 1px solid #4caf50;">
+                    <div class="model-item">
                         <h3><i class="fas fa-star"></i> llama3.2:3b (Recommended)</h3>
                         <p><strong>Best Overall Performance</strong> - Optimal balance of speed and accuracy for Q&A tasks</p>
                         <ul>
@@ -214,7 +227,7 @@
                         </ul>
                     </div>
                     
-                    <div class="model-item" style="background: #e3f2fd; padding: 1.5rem; border-radius: 8px; border: 1px solid #2196f3;">
+                    <div class="model-item">
                         <h3><i class="fas fa-bolt"></i> phi3:mini (Speed Optimized)</h3>
                         <p><strong>Fastest Response Times</strong> - Best for real-time applications</p>
                         <ul>
@@ -225,7 +238,7 @@
                         </ul>
                     </div>
                     
-                    <div class="model-item" style="background: #fff3e0; padding: 1.5rem; border-radius: 8px; border: 1px solid #ff9800;">
+                    <div class="model-item">
                         <h3><i class="fas fa-feather"></i> gemma:2b (Lightweight)</h3>
                         <p><strong>Resource Constrained</strong> - Minimal system requirements</p>
                         <ul>
@@ -275,7 +288,7 @@
                 <div class="usage-grid">
                     <div class="usage-item">
                         <h3><i class="fas fa-download"></i> Quick Setup</h3>
-                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        <div class="mini-card" style="font-family: var(--font-mono); font-size: 0.88rem; overflow-x: auto;">
                             <code>
 # Install Ollama<br>
 curl -fsSL https://ollama.com/install.sh | sh<br><br>
@@ -347,18 +360,19 @@ streamlit run main.py
 
     <footer class="main-footer">
         <div class="container">
-             <p><a href="projects.html" style="color: white; text-decoration: underline;">Back to All Projects</a></p>
+             <p><a href="projects.html"><i class="fas fa-arrow-left"></i> Back to All Projects</a></p>
             <div class="social-icons">
                 <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
                 <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
     <!-- JavaScript for Modal Functionality -->
     <script src="modal-gallery.js"></script>
+<script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

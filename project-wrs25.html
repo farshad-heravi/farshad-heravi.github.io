@@ -4,20 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Autonomous Robotic Cell for Multi-Stage Logistics Assembly and Packaging | Farshad Nozad Heravi</title>
+    <meta name="description" content="Autonomous packaging robotic cell validated at the World Robot Summit 2025 (Aichi, Japan) — 100% pick success, 20.7 s/bottle cycle time, under €500 hardware. ROS 2, MoveIt 2, behavior trees, YOLOv8.">
+    <link rel="canonical" href="https://farshad-heravi.github.io/project-wrs25.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://farshad-heravi.github.io/project-wrs25.html">
+    <meta property="og:title" content="Autonomous Robotic Cell for Multi-Stage Logistics Assembly and Packaging | Farshad Nozad Heravi">
+    <meta property="og:description" content="Autonomous packaging robotic cell validated at the World Robot Summit 2025 (Aichi, Japan) — 100% pick success, 20.7 s/bottle cycle time, under €500 hardware. ROS 2, MoveIt 2, behavior trees, YOLOv8.">
+    <meta property="og:image" content="https://farshad-heravi.github.io/media/images/wrs25_single_arm_thumbnail.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='monospace' font-size='50' font-weight='bold' text-anchor='middle' fill='%232dd4bf'%3EFH%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">Farshad Nozad Heravi</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -40,9 +53,8 @@
             </section>
 
             <!-- Hero Media -->
-            <div class="video-con
-            tainer">
-                <iframe width="100%" height="450" style="max-width: 800px; border-radius: 8px; display: block; margin: 0 auto; border: 1px solid #ddd;"
+            <div class="video-container">
+                <iframe
                     src="https://www.youtube.com/embed/6g4h9ilDDHo" 
                     title="WRS 2025 MRC Demo"
                     frameborder="0" 
@@ -57,15 +69,15 @@
                 <div class="overview-grid">
                     <div>
                         <h3><i class="fas fa-bullseye"></i> The Goal</h3>
-                        <p style="text-align: justify;">This system was developed to compete in the <strong>World Robot Summit (WRS) 2025 – Manufacturing Robot Category (MRC)</strong> in Aichi, Japan — a challenge organised by Japan's Ministry of Economy, Trade and Industry (METI) that evaluates robotic packaging systems against task completion rate, cycle time, and total hardware cost. The work was carried out within the <strong>EU Horizon Europe projects RENÉE</strong> (GA No. 101138415) and <strong>MASTERLY</strong> (GA No. 101091800), both targeting modular, adaptable robotic systems. The central challenge was integrating delicate assembly, vision-guided picking, and high-reliability sealing into a single autonomous pipeline under live competition time pressure.</p>
+                        <p>This system was developed to compete in the <strong>World Robot Summit (WRS) 2025 – Manufacturing Robot Category (MRC)</strong> in Aichi, Japan — a challenge organised by Japan's Ministry of Economy, Trade and Industry (METI) that evaluates robotic packaging systems against task completion rate, cycle time, and total hardware cost. The work was carried out within the <strong>EU Horizon Europe projects RENÉE</strong> (GA No. 101138415) and <strong>MASTERLY</strong> (GA No. 101091800), both targeting modular, adaptable robotic systems. The central challenge was integrating delicate assembly, vision-guided picking, and high-reliability sealing into a single autonomous pipeline under live competition time pressure.</p>
                         <h3><i class="fas fa-check-circle"></i> Key Outcomes</h3>
                         <ul>
-                            <li style="text-align: justify;"><strong>100% pick success rate</strong> achieved in Run 2 at WRS 2025 (improved from 66.67% in Run 1 after between-run grasp-parameter adjustment).</li>
-                            <li style="text-align: justify;"><strong>20.67 s/bottle</strong> mean cycle time in the official competition run.</li>
-                            <li style="text-align: justify;"><strong>Total hardware cost below 500 EUR</strong> (excluding the robot arm), demonstrating low-cost feasibility.</li>
-                            <li style="text-align: justify;">Designed a custom <strong>dual-mode wrist-mounted end-effector</strong> combining vacuum suction and parallel-jaw grasping in a single 3D-printed unit — eliminating tool-change overhead.</li>
-                            <li style="text-align: justify;">Implemented a <strong>four-level planning fallback</strong> (Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect) that autonomously recovered from planning failures without interrupting task execution.</li>
-                            <li style="text-align: justify;">Full end-to-end system validated under live competition conditions; execution trace recorded as structured ROS2 bags for post-hoc analysis.</li>
+                            <li><strong>100% pick success rate</strong> achieved in Run 2 at WRS 2025 (improved from 66.67% in Run 1 after between-run grasp-parameter adjustment).</li>
+                            <li><strong>20.67 s/bottle</strong> mean cycle time in the official competition run.</li>
+                            <li><strong>Total hardware cost below 500 EUR</strong> (excluding the robot arm), demonstrating low-cost feasibility.</li>
+                            <li>Designed a custom <strong>dual-mode wrist-mounted end-effector</strong> combining vacuum suction and parallel-jaw grasping in a single 3D-printed unit — eliminating tool-change overhead.</li>
+                            <li>Implemented a <strong>four-level planning fallback</strong> (Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect) that autonomously recovered from planning failures without interrupting task execution.</li>
+                            <li>Full end-to-end system validated under live competition conditions; execution trace recorded as structured ROS2 bags for post-hoc analysis.</li>
                         </ul>
                         <h3><i class="fas fa-cogs"></i> Tech Stack</h3>
                         <div class="project-tags">
@@ -85,12 +97,12 @@
                     </div>
                     <div>
                         <h3><i class="fas fa-user-cog"></i> My Role</h3>
-                        <p style="text-align: justify;">As the <strong>Project Lead</strong> and primary engineer, my involvement spanned the entire lifecycle of the robotic cell, from initial design and core software development to final system integration and performance validation.</p>
+                        <p>As the <strong>Project Lead</strong> and primary engineer, my involvement spanned the entire lifecycle of the robotic cell, from initial design and core software development to final system integration and performance validation.</p>
                         <ul>
-                            <li style="text-align: justify;"><Strong>Project Lead</Strong>: Defined scope, architecture, and requirements for WRS 2025 MRC compliance; managed timeline and resources; and conducted risk analysis for complex integration.</li>
-                            <li style="text-align: justify;"><Strong>Software Developer</Strong>: Developed core functionality using ROS 2 Humble, authoring custom nodes for peripheral control. Integrated the perception pipeline by developing a ROS 2 Action Server for vision requests, which encapsulates the developed YOLO object detection and pose estimation models within our team. Created custom Behavior Tree (BT.CPP V4) nodes to interface with ROS 2 Actions and Services for task-specific control.</li>
-                            <li style="text-align: justify;"><Strong>Control & Motion Planning</Strong>: Configured and fine-tuned <b>MoveIt 2</b> for the Universal Robots platform, defining collision objects and planning groups. * Implemented a <b>multi-planner strategy</b> utilizing <b>OMPL</b> for long-distance, general motions, and <b>Pilz industrial motion planners (LIN, PTP, CIRC)</b> for precision tasks like linear pick-and-place and semi-circular box assembly movements. * Developed <b>Behavior Tree (BT)</b> nodes capable of <b>dynamically adapting the planning scene</b> (e.g., adding/removing collision objects for gripped items like bottles or assembled boxes) based on the robot's current status. * Integrated <b>cached trajectory approaches</b> to ensure faster, more reliable, and repeatable execution of frequently used paths during high-reliability operations.</li>
-                            <li style="text-align: justify;"><strong>Integration and Experimentation</strong>: Executed the complete system integration, successfully interfacing the Motion Planning, Vision, and Behavior Tree components within the ROS 2 framework. * Performed detailed camera calibration (Hand-Eye) to achieve high positional accuracy necessary for assembly tasks. * Designed and conducted comprehensive experimental trials, gathering performance metrics (cycle time, accuracy, success rate) and performing iterative system tuning and optimization to maximize reliability under competition constraints.</li>
+                            <li><Strong>Project Lead</Strong>: Defined scope, architecture, and requirements for WRS 2025 MRC compliance; managed timeline and resources; and conducted risk analysis for complex integration.</li>
+                            <li><Strong>Software Developer</Strong>: Developed core functionality using ROS 2 Humble, authoring custom nodes for peripheral control. Integrated the perception pipeline by developing a ROS 2 Action Server for vision requests, which encapsulates the developed YOLO object detection and pose estimation models within our team. Created custom Behavior Tree (BT.CPP V4) nodes to interface with ROS 2 Actions and Services for task-specific control.</li>
+                            <li><Strong>Control & Motion Planning</Strong>: Configured and fine-tuned <b>MoveIt 2</b> for the Universal Robots platform, defining collision objects and planning groups. Implemented a <b>multi-planner strategy</b> utilizing <b>OMPL</b> for long-distance, general motions, and <b>Pilz industrial motion planners (LIN, PTP, CIRC)</b> for precision tasks like linear pick-and-place and semi-circular box assembly movements. Developed <b>Behavior Tree (BT)</b> nodes capable of <b>dynamically adapting the planning scene</b> (e.g., adding/removing collision objects for gripped items like bottles or assembled boxes) based on the robot's current status. Integrated <b>cached trajectory approaches</b> to ensure faster, more reliable, and repeatable execution of frequently used paths during high-reliability operations.</li>
+                            <li><strong>Integration and Experimentation</strong>: Executed the complete system integration, successfully interfacing the Motion Planning, Vision, and Behavior Tree components within the ROS 2 framework. Performed detailed camera calibration (Hand-Eye) to achieve high positional accuracy necessary for assembly tasks. Designed and conducted comprehensive experimental trials, gathering performance metrics (cycle time, accuracy, success rate) and performing iterative system tuning and optimization to maximize reliability under competition constraints.</li>
                         </ul>
                     </div>
                 </div>
@@ -102,14 +114,14 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item" >
                         <figure>
-                            <img src="media/images/projects_wrs25_workflow.jpg" alt="Workflow" style="display: block; margin: 0 auto; width: 60%; height: auto;">
+                            <img loading="lazy" src="media/images/projects_wrs25_workflow.jpg" alt="Workflow" style="width: 60%;">
                         </figure>
                         <h3>Challenge Goal</h3>
-                        <p style="text-align: justify;">
+                        <p>
                             The challenge consisted of assembling flat cardboard boxes, filling them with bottles, sealing the box, and finally placing the box on a conveyor belt. The robotic cell is designed to be able to handle the entire workflow autonomously.
                         </p>
                         <h3>Hardware Overview</h3>
-                        <p style="text-align: justify;">
+                        <p>
                             The workcell is built around a <strong>UR5e collaborative manipulator</strong> mounted on a rigid aluminium profile frame. All task-relevant fixtures are integrated into the same frame, making the system fully self-contained. The key hardware innovation is a <strong>custom dual-mode wrist-mounted end-effector</strong>: three suction cups and two parallel-jaw fingers are arranged at 90° on a common 3D-printed PLA mounting plate, enabling autonomous switching between grasping modalities (vacuum for cardboard; jaw for bottles) without any mechanical reconfiguration. An <strong>Intel RealSense D435i camera</strong> is mounted overhead in a fixed position, decoupling perception from manipulation and providing a stable viewpoint for the vision pipeline. Additional custom fixtures on the frame include:
                             <ul>
                                 <li>A Universal Robots UR5e robotic arm (850 mm reach, 5 kg payload)</li>
@@ -120,17 +132,17 @@
                                 <li>Aluminium profile frame (self-contained, no external infrastructure needed)</li>
                             </ul>
                         </p>
-                        <div style="display: flex; justify-content: space-around; gap: 1rem; flex-wrap: wrap;">
+                        <div class="figure-row">
                             <figure>
-                                <img src="media/images/projects_wrs25_whole_system_schematics_rviz.png" alt="Whole System Schematics in RViz" style="width: auto; height: 450px" />
+                                <img loading="lazy" src="media/images/projects_wrs25_whole_system_schematics_rviz.png" alt="Whole System Schematics in RViz" />
                                 <figcaption>System visualization in RViz showing the robotic cell and planning scene.</figcaption>
                             </figure>
                             <figure>
-                                <img src="media/images/projects_wrs25_whole_system_schematics_real.jpg" alt="Real System" style="width: auto; height: 450px" />
+                                <img loading="lazy" src="media/images/projects_wrs25_whole_system_schematics_real.jpg" alt="Real System" />
                                 <figcaption>Preliminary setup of the robotic cell.</figcaption>
                             </figure>
                             <figure>
-                                <img src="media/images/project_wrs25_dual_gripper.jpg" alt="Custom Dual-Mode End-Effector" style="width: auto; height: 450px" />
+                                <img loading="lazy" src="media/images/project_wrs25_dual_gripper.jpg" alt="Custom Dual-Mode End-Effector" />
                                 <figcaption>Custom dual-mode wrist-mounted end-effector combining vacuum suction cups and parallel-jaw fingers.</figcaption>
                             </figure>
                         </div>            
@@ -140,39 +152,39 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item">
                         <h3>Software Architecture</h3>
-                        <p style="text-align: justify;">The software stack is built on <strong>ROS2 Humble</strong> with four strictly separated layers: <em>Perception</em> (YOLOv8 inference + planar homography), <em>Task Management</em> (BehaviorTree.CPP v4), <em>Motion Planning</em> (MoveIt2 with Pilz + OMPL), and <em>Hardware Interfacing</em> (UR ROS2 driver + digital I/O). The Behaviour Tree is the sole orchestrator — perception, planning, and hardware interfacing communicate with it exclusively through typed ROS2 action and service interfaces. This strict separation means each layer can be independently validated and replaced without propagating structural changes. The full execution trace — BT node states, perception outputs, and joint trajectories — is recorded as a structured ROS2 bag for post-hoc analysis and regression testing.</p>
+                        <p>The software stack is built on <strong>ROS2 Humble</strong> with four strictly separated layers: <em>Perception</em> (YOLOv8 inference + planar homography), <em>Task Management</em> (BehaviorTree.CPP v4), <em>Motion Planning</em> (MoveIt2 with Pilz + OMPL), and <em>Hardware Interfacing</em> (UR ROS2 driver + digital I/O). The Behaviour Tree is the sole orchestrator — perception, planning, and hardware interfacing communicate with it exclusively through typed ROS2 action and service interfaces. This strict separation means each layer can be independently validated and replaced without propagating structural changes. The full execution trace — BT node states, perception outputs, and joint trajectories — is recorded as a structured ROS2 bag for post-hoc analysis and regression testing.</p>
                     </div>
                     <figure>
-                        <img src="media/images/projects_wrs25_ros2_architecture.jpeg" alt="ROS2 Architecture" style="width: 100%; height: auto;">
+                        <img loading="lazy" src="media/images/projects_wrs25_ros2_architecture.jpeg" alt="ROS2 Architecture" style="width: 100%; height: auto;">
                         <figcaption>ROS2 Architecture showing the different components and their communication.</figcaption>
                     </figure>
 
                     <div class="dive-item">
                         <h3>Task Management with Behaviour Trees</h3>
-                        <p style="text-align: justify;">To manage the complex sequence of actions (folding the box, picking, placing, sealing), I implemented a <b>Behaviour Tree (BT)</b>. BTs are ideal for robotics as they provide a modular and reactive way to define task logic. The tree was structured with high-level sequences like "AssembleBox" and "PackItems", which were composed of smaller, reusable actions. This approach made the system robust and easy to debug, as the state of the robot's logic was always clear and could react to sensor feedback or failures in a predictable manner. There is a BT node that continuously monitors the paused or emergency stop states and stops the robot and resume the tasks after the stop state is cleared.</p>
+                        <p>To manage the complex sequence of actions (folding the box, picking, placing, sealing), I implemented a <b>Behaviour Tree (BT)</b>. BTs are ideal for robotics as they provide a modular and reactive way to define task logic. The tree was structured with high-level sequences like "AssembleBox" and "PackItems", which were composed of smaller, reusable actions. This approach made the system robust and easy to debug, as the state of the robot's logic was always clear and could react to sensor feedback or failures in a predictable manner. There is a BT node that continuously monitors the paused or emergency stop states and stops the robot and resume the tasks after the stop state is cleared.</p>
                     </div>
 
                     <figure>
-                        <img src="media/images/projects_wrs25_BT_overview_img1.png" alt="Overall overview of the Behaviour Tree" style="width: 100%; height: auto;">
+                        <img loading="lazy" src="media/images/projects_wrs25_BT_overview_img1.png" alt="Overall overview of the Behaviour Tree" style="width: 100%; height: auto;">
                         <figcaption>Overall overview of the Behaviour Tree illustrated in Groot2. Each of the subtrees include various subtree/action nodes. Some of the subtrees' structures are presented in the gallery.</figcaption>
                     </figure>
                 </div>
 
                 <div class="deep-dive-grid">
                     <h3>Motion Planning</h3>
-                    <p style="text-align: justify;">Motion planning is handled by <strong>MoveIt2</strong> with a multi-planner strategy selected per task context via BT nodes:</p>
+                    <p>Motion planning is handled by <strong>MoveIt2</strong> with a multi-planner strategy selected per task context via BT nodes:</p>
                     <ul>
                         <li><strong>Pilz LIN</strong> — straight-line Cartesian paths for all pre-grasp approach, descent, retract, and place moves</li>
                         <li><strong>Pilz PTP</strong> — joint-space transitions to home and pre-pick configurations</li>
                         <li><strong>Pilz CIRC</strong> — circular arc motions for box erection (computed on-the-fly from live TCP pose and carton width)</li>
                         <li><strong>OMPL (RRTConnect)</strong> — collision-aware paths for long-distance general motions</li>
                     </ul>
-                    <p style="text-align: justify;"><strong>Planning robustness</strong> is handled by a reusable <code>go_to_pose_tree</code> subtree that wraps every Cartesian goal in a four-level Fallback: <em>Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect</em>. This cascade recovers from planning failures automatically without interrupting task execution. For paths requiring the tightest positional repeatability (sticker dispenser approach, two-horns closing tool engagement), execution is delegated directly to <strong>URScript</strong>, bypassing MoveIt2 and exploiting the UR5e controller's native path interpolation at its full control frequency. The MoveIt2 planning scene is kept geometrically consistent throughout the run: erected box models are inserted as collision objects after box erection and removed upon transfer to the delivery case.</p>
+                    <p><strong>Planning robustness</strong> is handled by a reusable <code>go_to_pose_tree</code> subtree that wraps every Cartesian goal in a four-level Fallback: <em>Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect</em>. This cascade recovers from planning failures automatically without interrupting task execution. For paths requiring the tightest positional repeatability (sticker dispenser approach, two-horns closing tool engagement), execution is delegated directly to <strong>URScript</strong>, bypassing MoveIt2 and exploiting the UR5e controller's native path interpolation at its full control frequency. The MoveIt2 planning scene is kept geometrically consistent throughout the run: erected box models are inserted as collision objects after box erection and removed upon transfer to the delivery case.</p>
                 </div>
 
                 <div class="deep-dive-grid">
                     <h3>Vision Pipeline — Planar Homography</h3>
-                    <p style="text-align: justify;">The perception layer subscribes to the RGB stream from the fixed overhead RealSense D435i and runs a fine-tuned <strong>YOLOv8</strong> model constrained to a predefined image window corresponding to the bottle supply region, suppressing false positives from workcell fixtures and background clutter without per-frame masking overhead. For each detection, the bounding-box centroid is mapped to the robot base frame through a <strong>pre-computed planar homography</strong> — calibrated against the known, constant table height. No depth data from the sensor is consumed at runtime; the 3D-to-2D projection is resolved entirely through this geometric constraint, making the pipeline fast and robust to depth sensor noise. Critically, scene estimation is <strong>re-executed at every BT tick</strong> (not once per pick cycle), ensuring that contact-induced bottle displacement or occlusion removal from prior picks is reflected in pose estimates before each grasp is committed.</p>
+                    <p>The perception layer subscribes to the RGB stream from the fixed overhead RealSense D435i and runs a fine-tuned <strong>YOLOv8</strong> model constrained to a predefined image window corresponding to the bottle supply region, suppressing false positives from workcell fixtures and background clutter without per-frame masking overhead. For each detection, the bounding-box centroid is mapped to the robot base frame through a <strong>pre-computed planar homography</strong> — calibrated against the known, constant table height. No depth data from the sensor is consumed at runtime; the 3D-to-2D projection is resolved entirely through this geometric constraint, making the pipeline fast and robust to depth sensor noise. Critically, scene estimation is <strong>re-executed at every BT tick</strong> (not once per pick cycle), ensuring that contact-induced bottle displacement or occlusion removal from prior picks is reflected in pose estimates before each grasp is committed.</p>
                 </div>
 
                 
@@ -182,10 +194,10 @@
             <section class="project-suggestions">
                 <h2>Vision Pipeline Results</h2>
                 <figure>
-                    <img src="media/images/project_wrs25_single_arm_vision_bottle_pose.jpeg" alt="Bottle Pose Detection Results" style="width: 100%; height: auto;">
+                    <img loading="lazy" src="media/images/project_wrs25_single_arm_vision_bottle_pose.jpeg" alt="Bottle Pose Detection Results" style="width: 100%; height: auto;">
                 </figure>
                 <figure>
-                    <img src="media/images/project_wrs25_single_arm_vision_bottle_pose_2.png" alt="Bottle Pose Detection 2 Results" style="width: 100%; height: auto;">
+                    <img loading="lazy" src="media/images/project_wrs25_single_arm_vision_bottle_pose_2.png" alt="Bottle Pose Detection 2 Results" style="width: 100%; height: auto;">
                     <figcaption>YOLOv8 bottle detection with planar homography back-projection to robot base frame. Grasp targets are updated at every BT tick to account for contact-induced displacement between picks.</figcaption>
                 </figure>
             </section>
@@ -193,50 +205,50 @@
             <!-- Competition Results -->
             <section class="technical-deep-dive one-column-deep-dive">
                 <h2>Competition Results — WRS 2025 (Aichi, Japan)</h2>
-                <p style="text-align: justify;">The system was evaluated during the official WRS 2025 Manufacturing Challenge. Each run required autonomously erecting a flat cardboard box, packing three bottles into designated slots, sealing, and transferring the carton — within a fixed time window.</p>
-                <div style="overflow-x: auto; margin-top: 1.5rem;">
-                    <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+                <p>The system was evaluated during the official WRS 2025 Manufacturing Challenge. Each run required autonomously erecting a flat cardboard box, packing three bottles into designated slots, sealing, and transferring the carton — within a fixed time window.</p>
+                <div class="table-wrap">
+                    <table class="results-table">
                         <thead>
-                            <tr style="background-color: #0d2c4e; color: white;">
-                                <th style="padding: 0.75rem 1rem; text-align: left; border: 1px solid #ddd;">Metric</th>
-                                <th style="padding: 0.75rem 1rem; text-align: center; border: 1px solid #ddd;">Run 1</th>
-                                <th style="padding: 0.75rem 1rem; text-align: center; border: 1px solid #ddd;">Run 2</th>
+                            <tr>
+                                <th>Metric</th>
+                                <th class="tc">Run 1</th>
+                                <th class="tc">Run 2</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Bottles attempted</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">3</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">3</td>
-                            </tr>
-                            <tr style="background-color: #f9f9f9;">
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Successfully packed</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">2</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;"><strong>3</strong></td>
+                                <td>Bottles attempted</td>
+                                <td class="tc">3</td>
+                                <td class="tc">3</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Pick success rate</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">66.67%</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;"><strong>100%</strong></td>
-                            </tr>
-                            <tr style="background-color: #f9f9f9;">
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Avg. cycle time (s/bottle)</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">21.03 s</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;"><strong>20.67 s</strong></td>
+                                <td>Successfully packed</td>
+                                <td class="tc">2</td>
+                                <td class="tc"><strong>3</strong></td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Total run time</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">198 s</td>
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;">240 s</td>
+                                <td>Pick success rate</td>
+                                <td class="tc">66.67%</td>
+                                <td class="tc"><strong>100%</strong></td>
                             </tr>
-                            <tr style="background-color: #f9f9f9;">
-                                <td style="padding: 0.65rem 1rem; border: 1px solid #ddd;">Total hardware cost (excl. robot arm)</td>
-                                <td colspan="2" style="padding: 0.65rem 1rem; border: 1px solid #ddd; text-align: center;"><strong>&lt; 500 EUR</strong></td>
+                            <tr>
+                                <td>Avg. cycle time (s/bottle)</td>
+                                <td class="tc">21.03 s</td>
+                                <td class="tc"><strong>20.67 s</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Total run time</td>
+                                <td class="tc">198 s</td>
+                                <td class="tc">240 s</td>
+                            </tr>
+                            <tr>
+                                <td>Total hardware cost (excl. robot arm)</td>
+                                <td colspan="2" class="tc"><strong>&lt; 500 EUR</strong></td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
-                <p style="text-align: justify; margin-top: 1rem; font-size: 0.9rem; color: #555;">The longer total run time in Run 2 reflects a safety verification pause inserted after the between-run grasp parameter adjustment; this pause was included in the official timing.</p>
+                <p class="table-note">The longer total run time in Run 2 reflects a safety verification pause inserted after the between-run grasp parameter adjustment; this pause was included in the official timing.</p>
             </section>
 
             <!-- Challenges & Solutions -->
@@ -245,18 +257,18 @@
                 <div class="deep-dive-grid">
                     <div class="dive-item">
                         <h3><i class="fas fa-exclamation-triangle"></i> Challenge 1: Grasp Failure on Small-Diameter Bottles</h3>
-                        <p style="text-align: justify;">In Run 1, one of three bottles failed to be grasped — a 66.67% success rate. Root-cause analysis during the inter-run break identified that a specific combination of small bottle diameter and contact-point location caused the parallel fingers to close on the bottle body rather than securing a stable grip. With only minutes between runs, a full redesign was impossible.</p>
-                        <p style="text-align: justify;"><strong>Solution:</strong> The pre-grasp approach pose and finger-closing offset parameters were adjusted directly in the BT blackboard configuration (loaded at runtime without recompiling), correcting the approach angle and closing delay for small-diameter profiles. Run 2 achieved 100% pick success with a tighter mean cycle time of 20.67 s/bottle.</p>
+                        <p>In Run 1, one of three bottles failed to be grasped — a 66.67% success rate. Root-cause analysis during the inter-run break identified that a specific combination of small bottle diameter and contact-point location caused the parallel fingers to close on the bottle body rather than securing a stable grip. With only minutes between runs, a full redesign was impossible.</p>
+                        <p><strong>Solution:</strong> The pre-grasp approach pose and finger-closing offset parameters were adjusted directly in the BT blackboard configuration (loaded at runtime without recompiling), correcting the approach angle and closing delay for small-diameter profiles. Run 2 achieved 100% pick success with a tighter mean cycle time of 20.67 s/bottle.</p>
                     </div>
                     <div class="dive-item">
                         <h3><i class="fas fa-exclamation-triangle"></i> Challenge 2: Planning Failures in Constrained Workspaces</h3>
-                        <p style="text-align: justify;">The single-arm cell requires the robot to reach across a cluttered workspace with erected cardboard boxes, custom fixtures, and dynamic collision objects. Straight-line Pilz LIN plans occasionally failed when the workspace was most constrained (e.g., after box erection added large collision objects near the arm's path).</p>
-                        <p style="text-align: justify;"><strong>Solution:</strong> A reusable <code>go_to_pose_tree</code> BT subtree was implemented that wraps every Cartesian goal in a four-level Fallback cascade: <em>Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect</em>. Planning failures are handled structurally by the tree, not as exceptions, so the robot autonomously retries with progressively less constrained planners without operator intervention.</p>
+                        <p>The single-arm cell requires the robot to reach across a cluttered workspace with erected cardboard boxes, custom fixtures, and dynamic collision objects. Straight-line Pilz LIN plans occasionally failed when the workspace was most constrained (e.g., after box erection added large collision objects near the arm's path).</p>
+                        <p><strong>Solution:</strong> A reusable <code>go_to_pose_tree</code> BT subtree was implemented that wraps every Cartesian goal in a four-level Fallback cascade: <em>Pilz LIN → Pilz PTP → CHOMP → OMPL RRTConnect</em>. Planning failures are handled structurally by the tree, not as exceptions, so the robot autonomously retries with progressively less constrained planners without operator intervention.</p>
                     </div>
                     <div class="dive-item">
                         <h3><i class="fas fa-exclamation-triangle"></i> Challenge 3: Precision for Sticker Application and Box Sealing</h3>
-                        <p style="text-align: justify;">The sticker dispenser pick and two-horns box closing required sub-centimetre repeatability — tolerances tighter than what MoveIt2's Cartesian controller reliably delivered at the required speed.</p>
-                        <p style="text-align: justify;"><strong>Solution:</strong> For these two specific motion primitives, trajectory execution was delegated directly to <strong>URScript</strong>, bypassing the MoveIt2 stack entirely and exploiting the UR5e controller's native path interpolation at its full onboard control frequency. This hybrid approach kept MoveIt2 for general planning while using the robot's native controller where repeatability was critical.</p>
+                        <p>The sticker dispenser pick and two-horns box closing required sub-centimetre repeatability — tolerances tighter than what MoveIt2's Cartesian controller reliably delivered at the required speed.</p>
+                        <p><strong>Solution:</strong> For these two specific motion primitives, trajectory execution was delegated directly to <strong>URScript</strong>, bypassing the MoveIt2 stack entirely and exploiting the UR5e controller's native path interpolation at its full onboard control frequency. This hybrid approach kept MoveIt2 for general planning while using the robot's native controller where repeatability was critical.</p>
                     </div>
                 </div>
             </section>
@@ -272,11 +284,11 @@
                             ['media/images/projects_wrs25_gotopose_subtree.png'],
                             ['GoToPose Subtree: ensures the success of motion planning using FALLBACKs to guarantee a valid trajectory.'],
                             ['GoToPose Subtree'])">
-                        <img src="media/images/projects_wrs25_pickABottle_subtree.png" 
+                        <img loading="lazy" src="media/images/projects_wrs25_pickABottle_subtree.png" 
                             alt="Pick a Bottle Subtree">
                         
                         <div class="image-description">
-                            <h4 style="text-align: center;">SubTrees' Structures</h4>
+                            <h4>SubTrees' Structures</h4>
                         </div>
                     </div>
                     
@@ -298,13 +310,13 @@
 
     <footer class="main-footer">
         <div class="container">
-             <p><a href="projects.html" style="color: white; text-decoration: underline;">Back to All Projects</a></p>
+             <p><a href="projects.html"><i class="fas fa-arrow-left"></i> Back to All Projects</a></p>
             <div class="social-icons">
                 <a href="mailto:f.n.heravi@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
                 <a href="https://www.linkedin.com/in/fheravi" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 <a href="https://github.com/farshad-heravi" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p>&copy; 2025 Farshad Nozad Heravi</p>
+            <p>&copy; <span class="footer-year">2026</span> Farshad Nozad Heravi</p>
         </div>
     </footer>
 
@@ -346,6 +358,7 @@
     <!-- JavaScript for Modal Functionality -->
     <script src="modal-gallery.js"></script>
 
+<script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00fa08e30eb342f49f66ea0161dc7675"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
