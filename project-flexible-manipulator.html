@@ -102,7 +102,7 @@
                     </div>
                     <div class="dive-item">
                         <h3>The Core Challenge: State Estimation</h3>
-                        <p>The primary difficulty in controlling flexible manipulators is knowing the exact state (position, velocity, deflection) of the flexible parts in real-time. To solve this, I developed an <b>Asynchronous Kalman Filter</b>. Unlike standard filters, this multi-rate approach was essential for fusing data from a diverse sensor suite with different frequencies and latencies—specifically, a <b>100Hz IMU</b> and a <b>30Hz camera vision system</b>. By correctly handling these variable delays, the filter successfully produced a clean, high-frequency state estimate running at <b>500 Hz</b>, providing the controller with the timely data it needed.</p>
+                        <p>The primary difficulty in controlling flexible manipulators is knowing the exact state (position, velocity, deflection) of the flexible parts in real-time. To solve this, I developed an <b>Asynchronous Kalman Filter</b>. Unlike standard filters, this multi-rate approach was essential for fusing data from a diverse sensor suite with different frequencies and latencies—specifically, a <b>250 Hz IMU</b>, a <b>60 Hz camera vision system</b>, and the <b>500 Hz</b> robot state. By correctly handling these variable delays, the filter successfully produced a clean, high-frequency state estimate running at <b>500 Hz</b>, providing the controller with the timely data it needed.</p>
                     </div>
                     <div class="dive-item">
                         <h3>Advanced Control & Experimental Validation</h3>
@@ -130,7 +130,7 @@
                     <!-- Schematic of the Rigid-Flexible Link Manipulator -->
                     <div class="gallery-item" onclick="openModal('media/images/rlfm_schematics.png',
                             'Schematic of the Rigid-Flexible Link Manipulator',
-                            'Detailed CAD rendering showing the complete assembly of the UR5e robotic arm with custom end-effector adapter, and the flexible link attachment. The design features a rigid attachment mounted to the robot flange, encompassing a realsense RGBD camera, and a slender light flexible link. A marker and an IMU sensor are installed on the tip point of the fleixibe linke.')">
+                            'Detailed CAD rendering showing the complete assembly of the UR5e robotic arm with custom end-effector adapter, and the flexible link attachment. The design features a rigid attachment mounted to the robot flange, encompassing an OAK-D RGB camera, and a slender light flexible link. A single-color marker and an IMU sensor are installed on the tip point of the fleixibe linke.')">
                         <img loading="lazy" src="media/images/rlfm_schematics.png" 
                         alt="The physical robot and camera setup">
                         
@@ -142,7 +142,7 @@
                     <!-- Dynamic modeling results -->
                     <div class="gallery-item" onclick="openModal('media/images/rflm_dynamic_modeling.png',
                         'Dynamic Modeling Validation with MSC ADAMS',
-                        'Comprehensive dynamic analysis results combining mode shape visualization with quantitative validation data. The flexible link was studied in boundary conditions considering its use case in the robot: a clamped-free and a cantilever-free BCs. The tables compare natural frequencies from the derived analytical model against MSC ADAMS simulation results. The consistently low error percentages (below 1%) demonstrate excellent agreement between the derived model and commercial simulation software, validating the accuracy and reliability of the dynamic modeling approach.')">
+                        'Comprehensive dynamic analysis results combining mode shape visualization with quantitative validation data. The flexible link was studied in boundary conditions considering its use case in the robot: a clamped-free and a cantilever-free BCs. The tables compare natural frequencies from the derived analytical model against MSC ADAMS simulation results. The consistently low error percentages (about 1%) demonstrate excellent agreement between the derived model and commercial simulation software, validating the accuracy and reliability of the dynamic modeling approach.')">
                         
                         <img loading="lazy" src="media/images/rflm_dynamic_modeling.png" 
                             alt="Validation of the dynamic model against the ADAMS numerical model">
@@ -179,7 +179,7 @@
                     <!-- MPC performance results -->
                     <div class="gallery-item" onclick="openModal('media/images/MPC_CF_try02_V2.png',
                         'Performance of MPC force controller',
-                        'Performance of MPC force controller on both trajectory tracking and vibration suppression goals. The scenario was a reciprocal motion of the end-effector, with a distance of 10cm. The plot demonstrates the effectiveness of the developed control strategies, limiting the vibrations to less than 2cm.')">
+                        'Performance of MPC force controller on both trajectory tracking and vibration suppression goals. The scenario was a reciprocal motion of the end-effector, with a distance of 10cm. The plot demonstrates the effectiveness of the developed control strategies, limiting the tip deflection to less than 2 mm.')">
                         
                         <img loading="lazy" src="media/images/MPC_CF_try02_V2.png" 
                             alt="Plot showing vibration with and without control">
